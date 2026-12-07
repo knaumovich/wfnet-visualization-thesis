@@ -1,0 +1,54 @@
+\documentclass[border=1pt]{standalone}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{mathpazo}
+\usepackage{caladea}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc}
+
+\tikzstyle{place}=[circle, line width=1.75pt, fill, top color=white, bottom color=white, draw=black, minimum size=40pt]
+\tikzstyle{trans}=[rectangle, line width=1.75pt, fill, top color=white, bottom color=white, draw=black, minimum size=32pt]
+\tikzstyle{arc}=[line width=1.75pt, -{LaTeX[round]}, black]
+\tikzstyle{token}=[circle, fill, draw=black, minimum size=4pt]
+\tikzstyle{glob-options}=[label distance=1pt*\scalenodes*\scale,x=1pt,y=-1pt,scale=\scale,every node/.style={transform shape}]
+
+
+
+\begin{document}
+	
+\def\scale{1.0}
+\def\scalenodes{1.0}
+\begin{tikzpicture}[glob-options]
+%% created by nd version 3.8.5 of 01/17/25 -- LAAS/CNRS
+\node[place, label=90:{\large $p_{0}$}](p0) at (30.0, 150.0) {};
+\node[place, label=90:{\large $p_{1}$}](p1) at (230.0, 110.0) {};
+\node[place, label=90:{\large $p_{2}$}](p2) at (230.0, 190.0) {};
+\node[place, label=90:{\large $p_{3}$}](p3) at (430.0, 110.0) {};
+\node[place, label=90:{\large $p_{4}$}](p4) at (630.0, 150.0) {};
+\node[token] at (p0) {};
+\node[trans, label=90:{\large \bf a}](t1) at (130.0,110.0) {\large $t_{1}$};
+\node[trans, label=-90:{\large \bf b}](t2) at (130.0,190.0) {\large $t_{2}$};
+\node[trans, label=90:{\large \bf c}](t3) at (330.0,50.0) {\large $t_{3}$};
+\node[trans, label=-90:{\large \bf d}](t4) at (330.0,110.0) {\large $t_{4}$};
+\node[trans, label=-90:{\large \bf e}](t5) at (430.0,190.0) {\large $t_{5}$};
+\node[trans, label=90:{\large \bf f}](t6) at (530.0,110.0) {\large $t_{6}$};
+\draw[arc](p0) -- (t1);
+\draw[arc](p0) -- (t2);
+\draw[arc](t1) -- (p1);
+\draw[arc](p1) -- (t3);
+\draw[arc](p1) -- (t4);
+\draw[arc](t2) -- (p2);
+\draw[arc](p2) -- (t5);
+\draw[arc](t3) -- (p3);
+\draw[arc](p3) -- (t6);
+\draw[arc](t4) -- (p3);
+\draw[arc](t5) -- (p4);
+\draw[arc](t6) -- (p4);
+\end{tikzpicture}
+
+
+
+
+\end{document}
+
+

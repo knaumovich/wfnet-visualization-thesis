@@ -1,0 +1,26 @@
+digraph wfn {
+rankdir = LR;
+"p0" [shape=circle,label="p0"];
+"p1" [shape=circle,label="p1"];
+"p2" [shape=circle,label="p2"];
+"p3" [shape=circle,label="p3"];
+"p4" [shape=circle,label="p4"];
+"t1" [shape=square,label="a"];
+"t2" [shape=square,label="b"];
+"t3" [shape=square,label="c"];
+"t4" [shape=square,label="d"];
+"t5" [shape=square,label="e"];
+"t6" [shape=square,label="f"];
+"p0" -> "t1";
+"p0" -> "t2";
+"p1" -> "t3";
+"p1" -> "t4";
+"p2" -> "t5";
+"p3" -> "t6";
+"t1" -> "p1";
+"t2" -> "p2";
+"t3" -> "p3";
+"t4" -> "p3";
+"t5" -> "p4";
+"t6" -> "p4";
+}

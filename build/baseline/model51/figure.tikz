@@ -1,0 +1,81 @@
+% arc "p0" -> "t0"
+\draw[arc] (40.225bp,206.000bp) .. controls (58.116bp,206.000bp) and (84.423bp,206.000bp) .. (100.860bp,206.000bp);
+% arc "p1" -> "t1"
+\draw[arc] (229.430bp,219.520bp) .. controls (247.080bp,236.050bp) and (276.820bp,263.910bp) .. (294.810bp,280.770bp);
+% arc "p1" -> "t5"
+\draw[arc] (222.590bp,187.530bp) .. controls (234.550bp,160.260bp) and (260.080bp,108.890bp) .. (295.000bp,76.000bp) .. controls (324.220bp,48.474bp) and (368.500bp,29.760bp) .. (391.660bp,21.242bp);
+% arc "p1" -> "t6"
+\draw[arc] (234.410bp,206.200bp) .. controls (288.580bp,206.760bp) and (440.570bp,208.340bp) .. (488.990bp,208.840bp);
+% arc "p2" -> "t2"
+\draw[arc] (428.220bp,295.790bp) .. controls (446.120bp,294.660bp) and (472.420bp,292.990bp) .. (488.860bp,291.960bp);
+% arc "p3" -> "t3"
+\draw[arc] (617.430bp,255.790bp) .. controls (635.080bp,239.620bp) and (664.820bp,212.390bp) .. (682.810bp,195.910bp);
+% arc "p3" -> "t7"
+\draw[arc] (617.430bp,282.520bp) .. controls (635.080bp,299.050bp) and (664.820bp,326.910bp) .. (682.810bp,343.770bp);
+% arc "p3" -> "t9"
+\draw[arc] (612.810bp,251.860bp) .. controls (631.200bp,219.720bp) and (670.640bp,150.800bp) .. (688.670bp,119.310bp);
+% arc "p3" -> "t10"
+\draw[arc] (612.460bp,286.220bp) .. controls (630.850bp,319.720bp) and (671.220bp,393.240bp) .. (689.140bp,425.860bp);
+% arc "p4" -> "t8"
+\draw[arc] (811.430bp,373.520bp) .. controls (829.080bp,390.050bp) and (858.820bp,417.910bp) .. (876.810bp,434.770bp);
+% arc "p5" -> "t4"
+\draw[arc] (814.420bp,186.440bp) .. controls (832.320bp,195.100bp) and (859.880bp,208.450bp) .. (876.880bp,216.680bp);
+% arc "t0" -> "p1"
+\draw[arc] (133.260bp,206.000bp) .. controls (149.730bp,206.000bp) and (175.990bp,206.000bp) .. (193.840bp,206.000bp);
+% arc "t1" -> "p2"
+\draw[arc] (327.260bp,295.320bp) .. controls (343.730bp,295.670bp) and (369.990bp,296.220bp) .. (387.840bp,296.600bp);
+% arc "t2" -> "p3"
+\draw[arc] (521.260bp,287.470bp) .. controls (537.840bp,283.630bp) and (564.330bp,277.490bp) .. (582.180bp,273.360bp);
+% arc "t3" -> "p5"
+\draw[arc] (715.260bp,181.360bp) .. controls (731.730bp,180.660bp) and (757.990bp,179.560bp) .. (775.840bp,178.810bp);
+% arc "t4" -> "p3"
+\draw[arc] (876.920bp,226.350bp) .. controls (828.300bp,233.920bp) and (675.710bp,257.680bp) .. (621.960bp,266.050bp);
+% arc "t5" -> "p5"
+\draw[arc] (424.100bp,14.452bp) .. controls (471.200bp,10.389bp) and (618.020bp,3.568bp) .. (715.000bp,64.000bp) .. controls (751.730bp,86.889bp) and (776.210bp,133.500bp) .. (787.610bp,159.480bp);
+% arc "t6" -> "p3"
+\draw[arc] (521.260bp,218.640bp) .. controls (538.570bp,229.570bp) and (566.690bp,247.330bp) .. (584.500bp,258.580bp);
+% arc "t7" -> "p4"
+\draw[arc] (715.260bp,358.320bp) .. controls (731.730bp,358.670bp) and (757.990bp,359.220bp) .. (775.840bp,359.600bp);
+% arc "t8" -> "p1"
+\draw[arc] (876.690bp,461.750bp) .. controls (845.540bp,486.360bp) and (771.640bp,538.000bp) .. (700.000bp,538.000bp) .. controls (407.000bp,538.000bp) and (407.000bp,538.000bp) .. (407.000bp,538.000bp) .. controls (262.180bp,538.000bp) and (224.850bp,298.350bp) .. (216.900bp,226.270bp);
+% arc "t9" -> "p1"
+\draw[arc] (682.580bp,104.080bp) .. controls (649.990bp,106.260bp) and (571.720bp,111.000bp) .. (506.000bp,111.000bp) .. controls (407.000bp,111.000bp) and (407.000bp,111.000bp) .. (407.000bp,111.000bp) .. controls (334.110bp,111.000bp) and (260.280bp,166.690bp) .. (229.680bp,192.790bp);
+% arc "t10" -> "p6"
+\draw[arc] (715.260bp,442.800bp) .. controls (731.730bp,443.670bp) and (757.990bp,445.050bp) .. (775.840bp,445.990bp);
+% node "p0"
+\node[place,minimum width=40.000bp,minimum height=40.000bp,label={above:{$p_{0}$}}] (n0) at (20.000bp,206.000bp) {};
+\node[token] at (n0.center) {};
+% node "p1"
+\node[place,minimum width=40.000bp,minimum height=40.000bp,label={above:{$p_{1}$}}] (n1) at (214.000bp,206.000bp) {};
+% node "p2"
+\node[place,minimum width=40.000bp,minimum height=40.000bp,label={above:{$p_{2}$}}] (n2) at (408.000bp,297.000bp) {};
+% node "p3"
+\node[place,minimum width=40.000bp,minimum height=40.000bp,label={above:{$p_{3}$}}] (n3) at (602.000bp,269.000bp) {};
+% node "p4"
+\node[place,minimum width=40.000bp,minimum height=40.000bp,label={above:{$p_{4}$}}] (n4) at (796.000bp,360.000bp) {};
+% node "p5"
+\node[place,minimum width=40.000bp,minimum height=40.000bp,label={above:{$p_{5}$}}] (n5) at (796.000bp,178.000bp) {};
+% node "p6"
+\node[place,minimum width=40.000bp,minimum height=40.000bp,label={above:{$p_{6}$}}] (n6) at (796.000bp,447.000bp) {};
+% node "t0"
+\node[trans,minimum width=32.000bp,minimum height=32.000bp,label={above:{\bfseries a}}] (n7) at (117.000bp,206.000bp) {$t_{0}$};
+% node "t1"
+\node[trans,minimum width=32.000bp,minimum height=32.000bp,label={above:{\bfseries c}}] (n8) at (311.000bp,295.000bp) {$t_{1}$};
+% node "t2"
+\node[trans,minimum width=32.000bp,minimum height=32.000bp,label={above:{\bfseries d}}] (n9) at (505.000bp,291.000bp) {$t_{2}$};
+% node "t3"
+\node[trans,minimum width=32.000bp,minimum height=32.000bp,label={above:{\bfseries g}}] (n10) at (699.000bp,182.000bp) {$t_{3}$};
+% node "t4"
+\node[trans,minimum width=32.000bp,minimum height=32.000bp,label={above:{\bfseries f}}] (n11) at (893.000bp,224.000bp) {$t_{4}$};
+% node "t5"
+\node[trans,minimum width=32.000bp,minimum height=32.000bp,label={above:{\bfseries e}}] (n12) at (408.000bp,16.000bp) {$t_{5}$};
+% node "t6"
+\node[trans,minimum width=32.000bp,minimum height=32.000bp,label={above:{\bfseries b}}] (n13) at (505.000bp,209.000bp) {$t_{6}$};
+% node "t7"
+\node[trans,minimum width=32.000bp,minimum height=32.000bp,label={above:{\bfseries h}}] (n14) at (699.000bp,358.000bp) {$t_{7}$};
+% node "t8"
+\node[trans,minimum width=32.000bp,minimum height=32.000bp,label={above:{\bfseries i}}] (n15) at (893.000bp,449.000bp) {$t_{8}$};
+% node "t9"
+\node[trans,minimum width=32.000bp,minimum height=32.000bp,label={above:{\bfseries j}}] (n16) at (699.000bp,103.000bp) {$t_{9}$};
+% node "t10"
+\node[trans,minimum width=32.000bp,minimum height=32.000bp,label={above:{\bfseries k}}] (n17) at (699.000bp,442.000bp) {$t_{10}$};
