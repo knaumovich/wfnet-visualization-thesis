@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "mode": "constrained",
+  "source_model": "model30.dot",
+  "node_count": 13,
+  "arc_count": 14,
+  "constraints": [],
+  "templates": [
+    {
+      "template": 9,
+      "members": [
+        "p1",
+        "t4",
+        "p4",
+        "t5"
+      ],
+      "relations": [],
+      "forward_chain": [],
+      "status": "skipped",
+      "reason": "0 viable return orientations",
+      "priority": 0
+    },
+    {
+      "template": 11,
+      "members": [
+        "p1",
+        "t1",
+        "p2",
+        "t2",
+        "p3",
+        "t3"
+      ],
+      "relations": [],
+      "forward_chain": [],
+      "status": "skipped",
+      "reason": "0 viable return orientations",
+      "priority": 1
+    },
+    {
+      "template": 3,
+      "members": [
+        "p1",
+        "t1",
+        "t4",
+        "t6"
+      ],
+      "relations": [
+        {
+          "type": "SameColumn",
+          "nodes": [
+            "t1",
+            "t4",
+            "t6"
+          ]
+        }
+      ],
+      "forward_chain": [],
+      "status": "applied",
+      "reason": null,
+      "priority": 2
+    },
+    {
+      "template": 4,
+      "members": [
+        "p1",
+        "t0",
+        "t3",
+        "t5"
+      ],
+      "relations": [
+        {
+          "type": "SameColumn",
+          "nodes": [
+            "t0",
+            "t3",
+            "t5"
+          ]
+        }
+      ],
+      "forward_chain": [],
+      "status": "applied",
+      "reason": null,
+      "priority": 3
+    },
+    {
+      "template": 2,
+      "members": [
+        "t1",
+        "p2",
+        "t2",
+        "p3",
+        "t3"
+      ],
+      "relations": [
+        {
+          "type": "SameRow",
+          "nodes": [
+            "t1",
+            "p2",
+            "t2",
+            "p3",
+            "t3"
+          ]
+        }
+      ],
+      "forward_chain": [
+        "t1",
+        "p2",
+        "t2",
+        "p3",
+        "t3"
+      ],
+      "status": "skipped",
+      "reason": "would relax additional forward arc preferences",
+      "priority": 4
+    },
+    {
+      "template": 2,
+      "members": [
+        "t4",
+        "p4",
+        "t5"
+      ],
+      "relations": [
+        {
+          "type": "SameRow",
+          "nodes": [
+            "t4",
+            "p4",
+            "t5"
+          ]
+        }
+      ],
+      "forward_chain": [
+        "t4",
+        "p4",
+        "t5"
+      ],
+      "status": "skipped",
+      "reason": "would relax additional forward arc preferences",
+      "priority": 5
+    }
+  ],
+  "relaxed_arcs": [
+    {
+      "tail": "t2",
+      "head": "p3",
+      "reason": "column precedence cycle"
+    },
+    {
+      "tail": "t4",
+      "head": "p4",
+      "reason": "column precedence cycle"
+    }
+  ],
+  "validation": {
+    "topology": true,
+    "geometry": true,
+    "sampled_clearance": true,
+    "mandatory_relations": true,
+    "applied_templates": true
+  },
+  "warnings": []
+}

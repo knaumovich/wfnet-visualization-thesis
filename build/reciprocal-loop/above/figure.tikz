@@ -1,0 +1,26 @@
+% applied template 14: "ready" -> "retry" -> "ready", return "retry" above
+% arc "source" -> "admit"
+\draw[arc] (39.279bp,113.170bp) .. controls (56.793bp,107.870bp) and (82.600bp,100.070bp) .. (100.820bp,94.556bp);
+% arc "ready" -> "retry"
+\draw[arc] (239.000bp,102.000bp) .. controls (239.000bp,102.000bp) and (245.000bp,144.000bp) .. (245.000bp,144.000bp);
+% arc "ready" -> "finish"
+\draw[arc] (245.150bp,88.000bp) .. controls (262.690bp,88.000bp) and (288.010bp,88.000bp) .. (305.840bp,88.000bp);
+% arc "admit" -> "ready"
+\draw[arc] (144.240bp,88.000bp) .. controls (162.100bp,88.000bp) and (187.220bp,88.000bp) .. (204.690bp,88.000bp);
+% arc "retry" -> "ready"
+\draw[arc] (205.000bp,144.000bp) .. controls (205.000bp,144.000bp) and (211.000bp,102.000bp) .. (211.000bp,102.000bp);
+% arc "finish" -> "done"
+\draw[arc] (348.130bp,94.423bp) .. controls (366.220bp,99.921bp) and (392.050bp,107.770bp) .. (409.620bp,113.110bp);
+% node "source"
+\node[place,minimum width=40.000bp,minimum height=40.000bp,label={above:{source}}] (n0) at (20.000bp,119.000bp) {};
+\node[token] at (n0.center) {};
+% node "ready"
+\node[place,minimum width=40.000bp,minimum height=40.000bp,label={below:{ready}}] (n1) at (225.000bp,88.000bp) {};
+% node "done"
+\node[place,minimum width=40.000bp,minimum height=40.000bp,label={above:{done}}] (n2) at (429.000bp,119.000bp) {};
+% node "admit"
+\node[trans,minimum width=43.000bp,minimum height=32.000bp,label={above:{\bfseries open}}] (n3) at (122.500bp,88.000bp) {admit};
+% node "retry"
+\node[trans,minimum width=39.000bp,minimum height=32.000bp,label={above:{\bfseries repeat}}] (n4) at (225.000bp,160.000bp) {retry};
+% node "finish"
+\node[trans,minimum width=42.000bp,minimum height=32.000bp,label={above:{\bfseries close}}] (n5) at (327.000bp,88.000bp) {finish};

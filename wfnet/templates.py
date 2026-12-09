@@ -1,7 +1,8 @@
-"""Detect layout preferences and exact diamonds in the validated topology."""
+"""Detect structural motifs in validated workflow nets."""
 
 from dataclasses import dataclass
 from typing import Optional, Union
+from urllib.parse import quote
 
 from .constraints import SameColumn, SameRow
 from .network import Network
@@ -53,6 +54,52 @@ def detect_diamonds(net: Network) -> list[Diamond]:
     return sorted(diamonds, key=lambda diamond: (diamond.template, diamond.split))
 
 
+def loop_identifier(ring):
+    """Model-local ID for a directed ring, independent of its starting vertex."""
+    ring = tuple(ring)
+    canonical = min(ring[i:] + ring[:i] for i in range(len(ring)))
+    return "loop/" + "/".join(quote(node, safe="") for node in canonical)
+
+
+def detect_return_cycles(net: Network, size: int) -> list[tuple[str, ...]]:
+    """Find induced two-, four- or six-node directed rings in a validated bipartite net."""
+    if size not in (2, 4, 6):
+        raise ValueError("supported return rings have two, four or six nodes")
+    incoming, outgoing = _neighbors(net)
+    if size == 2:
+        return sorted((n.id, back) for n in net.nodes if n.kind == "place"
+                      for back in incoming[n.id] & outgoing[n.id])
+    rings = []
+
+    def extend(path):
+        start, tail = path[0], path[-1]
+        choices = outgoing[tail] - incoming[tail]  # No reciprocal edge within the ring.
+        last = len(path) == size - 1
+        if last:
+            choices &= incoming[start] - outgoing[start]
+        for node in choices:
+            if node in path or (len(path) % 2 == 0 and node < start):
+                continue
+            # Only the closing vertex may touch the start again. Every other
+            # edge to an earlier, nonconsecutive vertex would be a chord.
+            interior = path[1:-1] if last else path[:-1]
+            if any(n in incoming[node] or n in outgoing[node] for n in interior):
+                continue
+            if last:
+                rings.append((*path, node))
+            else:
+                extend((*path, node))
+
+    for node in net.nodes:
+        if node.kind == "place":
+            extend((node.id,))
+    return sorted(rings)
+
+
+def detect_short_cycles(net: Network) -> list[tuple[str, ...]]:
+    return detect_return_cycles(net, 4)
+
+
 def detect_templates(net: Network) -> list[Match]:
     """Return the templates that propose a layout relation (1–6)."""
     incoming, outgoing = _neighbors(net)
@@ -77,3 +124,16 @@ def detect_templates(net: Network) -> list[Match]:
             number = 1 if node.kind == "place" else 2
             matches.append(Match(number, None, SameRow(tuple(chain))))
     return sorted(matches, key=lambda m: (m.template, m.center or "", m.relation.nodes))
+
+
+def shared_place_loop(ring, incoming, outgoing):
+    """Rotate a bounded ring to the unique place where outside flow enters and exits."""
+    for offset in range(0, len(ring), 2):
+        path = ring[offset:] + ring[:offset]
+        anchor = path[0]
+        if not (incoming[anchor] - set(path) and outgoing[anchor] - set(path)):
+            continue
+        if all(incoming[n] == {path[i-1]} and outgoing[n] == {path[(i+1) % len(path)]}
+               for i,n in enumerate(path) if i):
+            return path
+    return ()

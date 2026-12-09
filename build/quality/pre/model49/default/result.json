@@ -1,0 +1,342 @@
+{
+  "schema_version": 2,
+  "mode": "constrained",
+  "source_model": "model49.dot",
+  "node_count": 22,
+  "arc_count": 26,
+  "constraints": [],
+  "templates": [
+    {
+      "template": 14,
+      "members": [
+        "p5",
+        "t7"
+      ],
+      "relations": [],
+      "forward_chain": [],
+      "status": "skipped",
+      "reason": "reciprocal geometry supported only in legacy cycle mode",
+      "priority": 0
+    },
+    {
+      "template": 3,
+      "members": [
+        "p3",
+        "t3",
+        "t4"
+      ],
+      "relations": [
+        {
+          "type": "SameColumn",
+          "nodes": [
+            "t3",
+            "t4"
+          ]
+        }
+      ],
+      "forward_chain": [],
+      "status": "applied",
+      "reason": null,
+      "priority": 1
+    },
+    {
+      "template": 3,
+      "members": [
+        "p4",
+        "t5",
+        "t6"
+      ],
+      "relations": [
+        {
+          "type": "SameColumn",
+          "nodes": [
+            "t5",
+            "t6"
+          ]
+        }
+      ],
+      "forward_chain": [],
+      "status": "applied",
+      "reason": null,
+      "priority": 2
+    },
+    {
+      "template": 3,
+      "members": [
+        "p5",
+        "t10",
+        "t7"
+      ],
+      "relations": [
+        {
+          "type": "SameColumn",
+          "nodes": [
+            "t10",
+            "t7"
+          ]
+        }
+      ],
+      "forward_chain": [],
+      "status": "skipped",
+      "reason": "would relax additional forward arc preferences",
+      "priority": 3
+    },
+    {
+      "template": 4,
+      "members": [
+        "p5",
+        "t3",
+        "t4",
+        "t7"
+      ],
+      "relations": [
+        {
+          "type": "SameColumn",
+          "nodes": [
+            "t3",
+            "t4",
+            "t7"
+          ]
+        }
+      ],
+      "forward_chain": [],
+      "status": "skipped",
+      "reason": "would relax additional forward arc preferences",
+      "priority": 4
+    },
+    {
+      "template": 4,
+      "members": [
+        "p9",
+        "t6",
+        "t9"
+      ],
+      "relations": [
+        {
+          "type": "SameColumn",
+          "nodes": [
+            "t6",
+            "t9"
+          ]
+        }
+      ],
+      "forward_chain": [],
+      "status": "skipped",
+      "reason": "would relax additional forward arc preferences",
+      "priority": 5
+    },
+    {
+      "template": 5,
+      "members": [
+        "t0",
+        "p1",
+        "p2"
+      ],
+      "relations": [
+        {
+          "type": "SameColumn",
+          "nodes": [
+            "p1",
+            "p2"
+          ]
+        }
+      ],
+      "forward_chain": [],
+      "status": "applied",
+      "reason": null,
+      "priority": 6
+    },
+    {
+      "template": 5,
+      "members": [
+        "t7",
+        "p5",
+        "p7"
+      ],
+      "relations": [
+        {
+          "type": "SameColumn",
+          "nodes": [
+            "p5",
+            "p7"
+          ]
+        }
+      ],
+      "forward_chain": [],
+      "status": "skipped",
+      "reason": "would relax additional forward arc preferences",
+      "priority": 7
+    },
+    {
+      "template": 6,
+      "members": [
+        "t10",
+        "p5",
+        "p9"
+      ],
+      "relations": [
+        {
+          "type": "SameColumn",
+          "nodes": [
+            "p5",
+            "p9"
+          ]
+        }
+      ],
+      "forward_chain": [],
+      "status": "skipped",
+      "reason": "would relax additional forward arc preferences",
+      "priority": 8
+    },
+    {
+      "template": 6,
+      "members": [
+        "t7",
+        "p5",
+        "p6"
+      ],
+      "relations": [
+        {
+          "type": "SameColumn",
+          "nodes": [
+            "p5",
+            "p6"
+          ]
+        }
+      ],
+      "forward_chain": [],
+      "status": "applied",
+      "reason": null,
+      "priority": 9
+    },
+    {
+      "template": 1,
+      "members": [
+        "p1",
+        "t1",
+        "p3"
+      ],
+      "relations": [
+        {
+          "type": "SameRow",
+          "nodes": [
+            "p1",
+            "t1",
+            "p3"
+          ]
+        }
+      ],
+      "forward_chain": [
+        "p1",
+        "t1",
+        "p3"
+      ],
+      "status": "applied",
+      "reason": null,
+      "priority": 10
+    },
+    {
+      "template": 1,
+      "members": [
+        "p2",
+        "t2",
+        "p4"
+      ],
+      "relations": [
+        {
+          "type": "SameRow",
+          "nodes": [
+            "p2",
+            "t2",
+            "p4"
+          ]
+        }
+      ],
+      "forward_chain": [
+        "p2",
+        "t2",
+        "p4"
+      ],
+      "status": "applied",
+      "reason": null,
+      "priority": 11
+    },
+    {
+      "template": 1,
+      "members": [
+        "p7",
+        "t8",
+        "p8",
+        "t9"
+      ],
+      "relations": [
+        {
+          "type": "SameRow",
+          "nodes": [
+            "p7",
+            "t8",
+            "p8",
+            "t9"
+          ]
+        }
+      ],
+      "forward_chain": [
+        "p7",
+        "t8",
+        "p8",
+        "t9"
+      ],
+      "status": "applied",
+      "reason": null,
+      "priority": 12
+    }
+  ],
+  "relaxed_arcs": [
+    {
+      "tail": "t7",
+      "head": "p5",
+      "reason": "column precedence cycle"
+    }
+  ],
+  "validation": {
+    "topology": true,
+    "geometry": true,
+    "sampled_clearance": true,
+    "mandatory_relations": true,
+    "applied_templates": true
+  },
+  "warnings": [],
+  "metrics": {
+    "crossing_pairs": 0,
+    "crossing_events": 0,
+    "length": 3184.544112284342,
+    "node_bounds": [
+      -20.00016,
+      0.00015999999999927184,
+      1476.00016,
+      282.99984
+    ],
+    "node_area": 423367.61183989764,
+    "drawing_bounds": [
+      -20.00016,
+      0.00015999999999927184,
+      1476.00016,
+      282.99984
+    ],
+    "drawing_area": 423367.61183989764,
+    "forward": 25,
+    "backward": 1,
+    "vertical": 0,
+    "relaxed": 1,
+    "requested": 0,
+    "satisfied": 0,
+    "violated": 0,
+    "satisfaction_rate": null,
+    "detected": 13,
+    "full": 7,
+    "partial": 0,
+    "unmet": 6,
+    "skipped": 6,
+    "compliance_rate": 0.5384615384615384
+  }
+}

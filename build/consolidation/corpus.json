@@ -1,0 +1,948 @@
+[
+  {
+    "model": "model01",
+    "cyclic": false,
+    "nodes": 35,
+    "arcs": 40,
+    "instruction": "Umieść t3 nad t0.",
+    "baseline": {
+      "topology": true
+    },
+    "default": {
+      "topology": true,
+      "validated": true,
+      "applied": [
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        7,
+        7
+      ],
+      "skipped": []
+    },
+    "instructed": {
+      "topology": true,
+      "validated": true,
+      "applied": [
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        7,
+        7
+      ],
+      "skipped": []
+    }
+  },
+  {
+    "model": "model02",
+    "cyclic": false,
+    "nodes": 11,
+    "arcs": 12,
+    "instruction": "Umieść t4 nad t3.",
+    "baseline": {
+      "topology": true
+    },
+    "default": {
+      "topology": true,
+      "validated": true,
+      "applied": [
+        3,
+        3,
+        4,
+        4,
+        2,
+        7
+      ],
+      "skipped": []
+    },
+    "instructed": {
+      "topology": true,
+      "validated": true,
+      "applied": [
+        3,
+        3,
+        4,
+        4,
+        2,
+        7
+      ],
+      "skipped": []
+    }
+  },
+  {
+    "model": "model03",
+    "cyclic": false,
+    "nodes": 10,
+    "arcs": 10,
+    "instruction": "Umieść t3 nad t1.",
+    "baseline": {
+      "topology": true
+    },
+    "default": {
+      "topology": true,
+      "validated": true,
+      "applied": [
+        3,
+        4,
+        1,
+        2,
+        2
+      ],
+      "skipped": []
+    },
+    "instructed": {
+      "topology": true,
+      "validated": true,
+      "applied": [
+        3,
+        4,
+        1,
+        2,
+        2
+      ],
+      "skipped": []
+    }
+  },
+  {
+    "model": "model05",
+    "cyclic": true,
+    "nodes": 13,
+    "arcs": 14,
+    "instruction": "Umieść p4 nad p5.",
+    "baseline": {
+      "topology": true
+    },
+    "default": {
+      "topology": true,
+      "validated": true,
+      "applied": [
+        9,
+        5,
+        6,
+        1
+      ],
+      "skipped": [
+        3,
+        4
+      ]
+    },
+    "instructed": {
+      "topology": true,
+      "validated": true,
+      "applied": [
+        9,
+        5,
+        6,
+        1
+      ],
+      "skipped": [
+        3,
+        4
+      ]
+    }
+  },
+  {
+    "model": "model06",
+    "cyclic": true,
+    "nodes": 13,
+    "arcs": 14,
+    "instruction": "Umieść p2 nad p4.",
+    "baseline": {
+      "topology": true
+    },
+    "default": {
+      "topology": true,
+      "validated": true,
+      "applied": [
+        9,
+        5,
+        6,
+        1,
+        1,
+        1
+      ],
+      "skipped": [
+        3,
+        4
+      ]
+    },
+    "instructed": {
+      "topology": true,
+      "validated": true,
+      "applied": [
+        9,
+        5,
+        6,
+        1,
+        1
+      ],
+      "skipped": [
+        3,
+        4,
+        1
+      ]
+    }
+  },
+  {
+    "model": "model08",
+    "cyclic": false,
+    "nodes": 15,
+    "arcs": 16,
+    "instruction": "Umieść p3 nad p1.",
+    "baseline": {
+      "topology": true
+    },
+    "default": {
+      "topology": true,
+      "validated": true,
+      "applied": [
+        5,
+        6,
+        1,
+        1,
+        1
+      ],
+      "skipped": []
+    },
+    "instructed": {
+      "topology": true,
+      "validated": true,
+      "applied": [
+        5,
+        6,
+        1,
+        1,
+        1
+      ],
+      "skipped": []
+    }
+  },
+  {
+    "model": "model09",
+    "cyclic": false,
+    "nodes": 17,
+    "arcs": 18,
+    "instruction": "Umieść p6 nad p5.",
+    "baseline": {
+      "topology": true
+    },
+    "default": {
+      "topology": true,
+      "validated": true,
+      "applied": [
+        5,
+        5,
+        6,
+        6,
+        1,
+        1,
+        1,
+        1
+      ],
+      "skipped": []
+    },
+    "instructed": {
+      "topology": true,
+      "validated": true,
+      "applied": [
+        5,
+        5,
+        6,
+        6,
+        1,
+        1,
+        1,
+        1
+      ],
+      "skipped": []
+    }
+  },
+  {
+    "model": "model24",
+    "cyclic": true,
+    "nodes": 10,
+    "arcs": 10,
+    "instruction": "Umieść t1 nad t4.",
+    "baseline": {
+      "topology": true
+    },
+    "default": {
+      "topology": true,
+      "validated": true,
+      "applied": [
+        3,
+        4
+      ],
+      "skipped": [
+        11,
+        2
+      ]
+    },
+    "instructed": {
+      "topology": true,
+      "validated": true,
+      "applied": [
+        3,
+        4
+      ],
+      "skipped": [
+        11,
+        2
+      ]
+    }
+  },
+  {
+    "model": "model30",
+    "cyclic": true,
+    "nodes": 13,
+    "arcs": 14,
+    "instruction": "Umieść t6 nad t4.",
+    "baseline": {
+      "topology": true
+    },
+    "default": {
+      "topology": true,
+      "validated": true,
+      "applied": [
+        3,
+        4
+      ],
+      "skipped": [
+        9,
+        11,
+        2,
+        2
+      ]
+    },
+    "instructed": {
+      "topology": true,
+      "validated": true,
+      "applied": [
+        3,
+        4
+      ],
+      "skipped": [
+        9,
+        11,
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "model": "model41",
+    "cyclic": false,
+    "nodes": 22,
+    "arcs": 24,
+    "instruction": "Umieść t6 nad t5.",
+    "baseline": {
+      "topology": true
+    },
+    "default": {
+      "topology": true,
+      "validated": true,
+      "applied": [
+        3,
+        5,
+        5,
+        6,
+        6,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "skipped": [
+        4
+      ]
+    },
+    "instructed": {
+      "topology": true,
+      "validated": true,
+      "applied": [
+        3,
+        5,
+        5,
+        6,
+        6,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "skipped": [
+        4
+      ]
+    }
+  },
+  {
+    "model": "model42",
+    "cyclic": false,
+    "nodes": 19,
+    "arcs": 25,
+    "instruction": "Umieść t2 nad t1.",
+    "baseline": {
+      "topology": true
+    },
+    "default": {
+      "topology": true,
+      "validated": true,
+      "applied": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        5,
+        6,
+        6,
+        6,
+        6,
+        1
+      ],
+      "skipped": []
+    },
+    "instructed": {
+      "topology": true,
+      "validated": true,
+      "applied": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        5,
+        6,
+        6,
+        6,
+        6,
+        1
+      ],
+      "skipped": []
+    }
+  },
+  {
+    "model": "model43",
+    "cyclic": true,
+    "nodes": 24,
+    "arcs": 31,
+    "instruction": "Umieść t4 nad t3.",
+    "baseline": {
+      "topology": true
+    },
+    "default": {
+      "topology": true,
+      "validated": true,
+      "applied": [
+        11,
+        11,
+        3,
+        3,
+        3,
+        4,
+        5,
+        5,
+        5,
+        6,
+        6,
+        1,
+        1
+      ],
+      "skipped": [
+        14,
+        14,
+        11,
+        4,
+        4,
+        4
+      ]
+    },
+    "instructed": {
+      "topology": true,
+      "validated": true,
+      "applied": [
+        11,
+        11,
+        3,
+        3,
+        3,
+        4,
+        5,
+        5,
+        5,
+        6,
+        6,
+        1,
+        1
+      ],
+      "skipped": [
+        14,
+        14,
+        11,
+        4,
+        4,
+        4
+      ]
+    }
+  },
+  {
+    "model": "model44",
+    "cyclic": true,
+    "nodes": 18,
+    "arcs": 20,
+    "instruction": "Umieść p2 nad p3.",
+    "baseline": {
+      "topology": true
+    },
+    "default": {
+      "topology": true,
+      "validated": true,
+      "applied": [
+        11,
+        5,
+        6,
+        1,
+        1,
+        1,
+        2
+      ],
+      "skipped": [
+        3,
+        4
+      ]
+    },
+    "instructed": {
+      "topology": true,
+      "validated": true,
+      "applied": [
+        11,
+        5,
+        6,
+        1,
+        1,
+        1,
+        2
+      ],
+      "skipped": [
+        3,
+        4
+      ]
+    }
+  },
+  {
+    "model": "model45",
+    "cyclic": false,
+    "nodes": 27,
+    "arcs": 29,
+    "instruction": "Umieść p5 nad p4.",
+    "baseline": {
+      "topology": true
+    },
+    "default": {
+      "topology": true,
+      "validated": true,
+      "applied": [
+        4,
+        5,
+        5,
+        5,
+        6,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "skipped": [
+        6
+      ]
+    },
+    "instructed": {
+      "topology": true,
+      "validated": true,
+      "applied": [
+        4,
+        5,
+        5,
+        5,
+        6,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "skipped": [
+        6
+      ]
+    }
+  },
+  {
+    "model": "model46",
+    "cyclic": true,
+    "nodes": 24,
+    "arcs": 26,
+    "instruction": "Umieść t4 nad t3.",
+    "baseline": {
+      "topology": true
+    },
+    "default": {
+      "topology": true,
+      "validated": true,
+      "applied": [
+        3,
+        4,
+        5,
+        5,
+        6,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "skipped": [
+        11,
+        2
+      ]
+    },
+    "instructed": {
+      "topology": true,
+      "validated": true,
+      "applied": [
+        3,
+        4,
+        5,
+        5,
+        6,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "skipped": [
+        11,
+        2
+      ]
+    }
+  },
+  {
+    "model": "model47",
+    "cyclic": false,
+    "nodes": 31,
+    "arcs": 39,
+    "instruction": "Umieść p16 nad p15.",
+    "baseline": {
+      "topology": true
+    },
+    "default": {
+      "topology": true,
+      "validated": true,
+      "applied": [
+        3,
+        3,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6,
+        1,
+        1,
+        7,
+        8
+      ],
+      "skipped": [
+        4,
+        5,
+        6,
+        6
+      ]
+    },
+    "instructed": {
+      "topology": true,
+      "validated": true,
+      "applied": [
+        3,
+        3,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6,
+        1,
+        1,
+        7,
+        8
+      ],
+      "skipped": [
+        4,
+        5,
+        6,
+        6
+      ]
+    }
+  },
+  {
+    "model": "model48",
+    "cyclic": false,
+    "nodes": 30,
+    "arcs": 34,
+    "instruction": "Umieść t7 nad t5.",
+    "baseline": {
+      "topology": true
+    },
+    "default": {
+      "topology": true,
+      "validated": true,
+      "applied": [
+        3,
+        4,
+        5,
+        5,
+        6,
+        6,
+        6,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "skipped": []
+    },
+    "instructed": {
+      "topology": true,
+      "validated": true,
+      "applied": [
+        3,
+        4,
+        5,
+        5,
+        6,
+        6,
+        6,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "skipped": []
+    }
+  },
+  {
+    "model": "model49",
+    "cyclic": true,
+    "nodes": 22,
+    "arcs": 26,
+    "instruction": "Umieść t6 nad t5.",
+    "baseline": {
+      "topology": true
+    },
+    "default": {
+      "topology": true,
+      "validated": true,
+      "applied": [
+        3,
+        3,
+        5,
+        6,
+        1,
+        1,
+        1
+      ],
+      "skipped": [
+        14,
+        3,
+        4,
+        4,
+        5,
+        6
+      ]
+    },
+    "instructed": {
+      "topology": true,
+      "validated": true,
+      "applied": [
+        3,
+        3,
+        5,
+        6,
+        1,
+        1,
+        1
+      ],
+      "skipped": [
+        14,
+        3,
+        4,
+        4,
+        5,
+        6
+      ]
+    }
+  },
+  {
+    "model": "model50",
+    "cyclic": true,
+    "nodes": 50,
+    "arcs": 58,
+    "instruction": "Umieść t13 nad t12.",
+    "baseline": {
+      "topology": true
+    },
+    "default": {
+      "topology": true,
+      "validated": true,
+      "applied": [
+        9,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "skipped": [
+        3,
+        4,
+        5
+      ]
+    },
+    "instructed": {
+      "topology": true,
+      "validated": true,
+      "applied": [
+        9,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "skipped": [
+        3,
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "model": "model51",
+    "cyclic": true,
+    "nodes": 18,
+    "arcs": 22,
+    "instruction": "Umieść t9 nad t7.",
+    "baseline": {
+      "topology": true
+    },
+    "default": {
+      "topology": true,
+      "validated": true,
+      "applied": [
+        9,
+        11,
+        3,
+        2,
+        2
+      ],
+      "skipped": [
+        9,
+        11,
+        11,
+        3,
+        4,
+        4,
+        4
+      ]
+    },
+    "instructed": {
+      "topology": true,
+      "validated": true,
+      "applied": [
+        9,
+        11,
+        3,
+        2,
+        2
+      ],
+      "skipped": [
+        9,
+        11,
+        11,
+        3,
+        4,
+        4,
+        4
+      ]
+    }
+  }
+]

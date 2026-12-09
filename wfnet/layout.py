@@ -1,9 +1,9 @@
 import json
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from itertools import combinations
 from statistics import median
 
-from .constraints import Above, SameColumn, SameRow
+from .constraints import Above, EqualHorizontalSpacing, HorizontalOrder, LeftOf, SameColumn, SameRow, VerticalOrder, validate_relation
 from .network import Network, graphviz
 from .resolution import resolve
 from .templates import detect_diamonds, detect_templates
@@ -33,6 +33,7 @@ class Route:
 class Layout:
     boxes: dict[str, Box]
     routes: list[Route]
+    label_sides: dict[str, str] = field(default_factory=dict)
 
 
 def point(pair: str) -> Point:
@@ -44,7 +45,7 @@ def baseline_layout(net: Network) -> Layout:
     return graphviz_layout(net)
 
 
-def graphviz_layout(net: Network, columns=(), positions=None, ordering=()) -> Layout:
+def graphviz_layout(net: Network, columns=(), positions=None, ordering=(), ports=None) -> Layout:
     # Graphviz and TikZ both use upward Y. Keep all geometry in PostScript points
     # (bp, 72/inch), converting Graphviz's node sizes from inches here.
     lines = [
@@ -68,7 +69,11 @@ def graphviz_layout(net: Network, columns=(), positions=None, ordering=()) -> La
         members = " ".join(aliases[name] for name in group)
         lines.append(f"{{rank=same; {members};}}")
     for tail, head in net.arcs:
-        lines.append(f"{aliases[tail]} -> {aliases[head]};")
+        attributes = ""
+        if ports and (tail, head) in ports:
+            start, end = ports[tail, head]
+            attributes = f" [tailport={start}, headport={end}]"
+        lines.append(f"{aliases[tail]} -> {aliases[head]}{attributes};")
     for left, right in ordering:
         lines.append(f"{aliases[left]} -> {aliases[right]} [style=invis];")
     # neato's no-layout mode accepts final centers in bp and routes all splines
@@ -137,10 +142,18 @@ def align_rows(boxes, rows, above):
 
 
 def relation_holds(layout, relation):
+    validate_relation(relation, layout.boxes)
     xs, ys = zip(*(layout.boxes[n].center for n in relation.nodes))
-    if isinstance(relation, Above):
-        upper, lower = (layout.boxes[n] for n in relation.nodes)
-        return ys[0] - ys[1] >= (upper.height + lower.height) / 2 + ROW_GAP - ALIGN_TOLERANCE
+    boxes = [layout.boxes[n] for n in relation.nodes]
+    if isinstance(relation, (Above, VerticalOrder)):
+        return all(high.center[1] - low.center[1] >= (high.height + low.height) / 2 + ROW_GAP - ALIGN_TOLERANCE
+                   for high, low in zip(boxes, boxes[1:]))
+    if isinstance(relation, (LeftOf, HorizontalOrder, EqualHorizontalSpacing)):
+        gaps = [b - a for a, b in zip(xs, xs[1:])]
+        if isinstance(relation, EqualHorizontalSpacing) and max(gaps) - min(gaps) > ALIGN_TOLERANCE:
+            return False
+        return all(gap >= (left.width + right.width) / 2 + ROW_GAP - ALIGN_TOLERANCE
+                   for gap, left, right in zip(gaps, boxes, boxes[1:]))
     if isinstance(relation, SameColumn):
         return max(xs) - min(xs) <= ALIGN_TOLERANCE
     return max(ys) - min(ys) <= ALIGN_TOLERANCE

@@ -280,3 +280,176 @@ def test_centering_preserves_mandatory_endpoint_clearance(tmp_path):
     boxes = read_tikz_geometry(tmp_path / "figure.tikz").boxes
     high, low = boxes["p1"], boxes["t4"]
     assert high.center[1] - low.center[1] - (high.height + low.height) / 2 >= ROW_GAP - ALIGN_TOLERANCE
+
+
+@pytest.mark.parametrize("model,expected", [
+    ("model05", ['  "p1" -> "t1" -> "p3" -> "t2" -> "p1"']),
+    ("model51", ['  "p1" -> "t6" -> "p3" -> "t9" -> "p1"',
+                 '  "p3" -> "t3" -> "p5" -> "t4" -> "p3"']),
+    ("model43", []),
+    ("model02", []),
+])
+def test_inspect_cycle_candidates(model, expected):
+    dot = MODEL.with_name(model + ".dot")
+    result = subprocess.run([sys.executable, "-m", "wfnet", "inspect-cycles", dot],
+                            cwd=ROOT, capture_output=True, text=True)
+    assert result.returncode == 0, result.stderr
+    assert result.stdout.splitlines() == [
+        f"{dot.name}: templates 9/10, four-node cycle candidates: {len(expected)}", *expected,
+    ]
+
+
+def test_inspect_cycles_validates_before_reporting(tmp_path):
+    dot = tmp_path / "invalid.dot"
+    dot.write_text("digraph { node [shape=circle]; a -> b; }")
+    result = subprocess.run([sys.executable, "-m", "wfnet", "inspect-cycles", dot],
+                            cwd=ROOT, capture_output=True, text=True)
+    assert result.returncode == 1
+    assert result.stdout == "" and "connect a place and a transition" in result.stderr
+
+
+@pytest.mark.parametrize("side,number", [("above", 9), ("below", 10)])
+def test_model05_short_cycle_layout(tmp_path, side, number):
+    model = MODEL.with_name("model05.dot")
+    result = render(tmp_path, "--return-side", side, model=model, mode="cycle")
+    assert result.returncode == 0, result.stderr
+    assert f'applied template {number}: "p1" -> "t1" -> "p3", return "t2" {side}' in result.stdout
+    tikz = (tmp_path / "figure.tikz").read_text()
+    assert tikz.count(r"\node[token]") == 1 and r"\node[token] at (n0.center)" in tikz
+    drawing = read_tikz_geometry(tmp_path / "figure.tikz")
+    net = parse_dot(model.read_text())
+    assert set(drawing.boxes) == {n.id for n in net.nodes}
+    assert Counter((r.tail, r.head) for r in drawing.routes) == Counter(net.arcs)
+    p, f, q, back = (drawing.boxes[n] for n in ("p1", "t1", "p3", "t2"))
+    assert p.center[0] < f.center[0] < q.center[0]
+    assert max(abs(p.center[1] - f.center[1]), abs(q.center[1] - f.center[1])) <= ALIGN_TOLERANCE
+    assert abs(back.center[0] - f.center[0]) <= ALIGN_TOLERANCE
+    dy = (back.center[1] - f.center[1]) * (1 if side == "above" else -1)
+    assert dy - (back.height + f.height) / 2 >= ROW_GAP - ALIGN_TOLERANCE
+    # Keep the outgoing branch to p2 clear of the return path.
+    assert (drawing.boxes["p2"].center[1] - f.center[1]) * (back.center[1] - f.center[1]) < 0
+    check_clearance_and_routing(net, drawing)
+
+
+def test_cycle_rejection_keeps_previous_drawing(tmp_path):
+    out = tmp_path / "draw"
+    assert render(out, model=MODEL.with_name("model05.dot"), mode="cycle").returncode == 0
+    original = {p.name: p.read_bytes() for p in out.iterdir()}
+    assert b"applied template 9" in original["figure.tikz"]
+    for model, message in [("model02", "found 0"), ("model43", "found 5"),
+                           ("model51", "found 5"), ("model30", "found 2"),
+                           ("model24", "no isolated return")]:
+        result = render(out, model=MODEL.with_name(model + ".dot"), mode="cycle")
+        assert result.returncode == 1
+        assert message in result.stderr and "--mode baseline" in result.stderr
+        assert {p.name: p.read_bytes() for p in out.iterdir()} == original
+
+
+@pytest.mark.parametrize("mode", ["rules", "baseline"])
+def test_return_side_requires_cycle_mode(tmp_path, mode):
+    result = render(tmp_path, "--return-side", "below", mode=mode)
+    assert result.returncode == 1 and "--return-side requires --mode cycle" in result.stderr
+
+
+@pytest.mark.parametrize("side,number", [("above", 11), ("below", 12)])
+def test_model44_six_node_cycle(tmp_path, side, number):
+    model = MODEL.with_name("model44.dot")
+    result = render(tmp_path, "--return-side", side, mode="cycle", model=model)
+    assert result.returncode == 0, result.stderr
+    assert f'applied template {number}: "p1" -> "t1" -> "p4" -> "t4" -> "p7", return "t6" {side}' in result.stdout
+    drawing = read_tikz_geometry(tmp_path / "figure.tikz")
+    net = parse_dot(model.read_text())
+    assert set(drawing.boxes) == {n.id for n in net.nodes}
+    assert Counter((r.tail, r.head) for r in drawing.routes) == Counter(net.arcs)
+    row = [drawing.boxes[n] for n in ("p1", "t1", "p4", "t4", "p7")]
+    assert all(a.center[0] < b.center[0] for a, b in zip(row, row[1:]))
+    ys = [b.center[1] for b in row]
+    assert max(ys) - min(ys) <= ALIGN_TOLERANCE
+    middle, back = row[2], drawing.boxes["t6"]
+    assert abs(middle.center[0] - back.center[0]) <= ALIGN_TOLERANCE
+    dy = (back.center[1] - middle.center[1]) * (1 if side == "above" else -1)
+    assert dy - (back.height + middle.height) / 2 >= ROW_GAP - ALIGN_TOLERANCE
+    tikz = (tmp_path / "figure.tikz").read_text()
+    assert tikz.count(r"\node[token]") == 1 and r"\node[token] at (n0.center)" in tikz
+    xs = [drawing.boxes[n].center[0] for n in ("p5", "p6", "p7")]
+    assert max(xs) - min(xs) <= ALIGN_TOLERANCE
+    # Keep the two independent approaches to t5 on separate horizontal rows.
+    for branch in [("p2", "t2", "p5"), ("p3", "t3", "p6")]:
+        ys = [drawing.boxes[n].center[1] for n in branch]
+        assert max(ys) - min(ys) <= ALIGN_TOLERANCE
+    check_clearance_and_routing(net, drawing)
+
+
+def test_inspect_six_node_candidate_without_assuming_orientation():
+    for model, ring in [("model44", ("p1", "t1", "p4", "t4", "p7", "t6", "p1")),
+                        ("model24", ("p1", "t1", "p2", "t2", "p3", "t3", "p1"))]:
+        dot = MODEL.with_name(model + ".dot")
+        result = subprocess.run([sys.executable, "-m", "wfnet", "inspect-cycles", dot, "--nodes", "6"],
+                                cwd=ROOT, capture_output=True, text=True)
+        assert result.returncode == 0, result.stderr
+        assert result.stdout.splitlines() == [
+            f"{dot.name}: templates 11/12, six-node cycle candidates: 1",
+            "  " + " -> ".join(f'"{n}"' for n in ring),
+        ]
+
+
+@pytest.mark.parametrize("side,number", [("below", 13), ("above", 14)])
+def test_reciprocal_loop_layout(tmp_path, side, number):
+    model = ROOT / "examples" / "reciprocal-loop.dot"
+    result = render(tmp_path, "--return-side", side, mode="cycle", model=model)
+    assert result.returncode == 0, result.stderr
+    assert f'applied template {number}: "ready" -> "retry" -> "ready"' in result.stdout
+    tikz = (tmp_path / "figure.tikz").read_text()
+    assert tikz.count(r"\node[token]") == 1 and r"\node[token] at (n0.center)" in tikz
+    for name, label_side in (("ready", "above" if side == "below" else "below"), ("retry", side)):
+        command = tikz.split(f'% node "{name}"\n')[1].splitlines()[0]
+        assert "label={" + label_side + ":" in command
+    drawing = read_tikz_geometry(tmp_path / "figure.tikz")
+    net = parse_dot(model.read_text())
+    assert set(drawing.boxes) == {n.id for n in net.nodes}
+    assert Counter((r.tail, r.head) for r in drawing.routes) == Counter(net.arcs)
+    left, place, right, back = (drawing.boxes[n] for n in ("admit", "ready", "finish", "retry"))
+    assert left.center[0] < place.center[0] < right.center[0]
+    ys = [b.center[1] for b in (left, place, right)]
+    assert max(ys) - min(ys) <= ALIGN_TOLERANCE
+    assert abs(place.center[0] - back.center[0]) <= ALIGN_TOLERANCE
+    dy = (back.center[1] - place.center[1]) * (1 if side == "above" else -1)
+    assert dy - (back.height + place.height) / 2 >= ROW_GAP - ALIGN_TOLERANCE
+    check_clearance_and_routing(net, drawing)
+    arcs = {(r.tail, r.head): r for r in drawing.routes}
+    there = arcs["ready", "retry"]
+    home = arcs["retry", "ready"]
+    # The two arrowheads must attach on opposite sides of the common centerline.
+    x = place.center[0]
+    assert there.points[-1][0] > x > home.points[-1][0]
+    assert abs(there.points[-1][0] - home.points[-1][0]) > min(place.width, back.width) / 4
+
+
+@pytest.mark.parametrize("model,expected", [
+    ("model43", [("p1", "t1"), ("p2", "t2")]),
+    ("model49", [("p5", "t7")]),
+    ("model05", []),
+])
+def test_inspect_reciprocal_candidates(model, expected):
+    dot = MODEL.with_name(model + ".dot")
+    result = subprocess.run([sys.executable, "-m", "wfnet", "inspect-cycles", dot, "--nodes", "2"],
+                            cwd=ROOT, capture_output=True, text=True)
+    assert result.returncode == 0, result.stderr
+    assert result.stdout.splitlines() == [
+        f"{dot.name}: templates 13/14, two-node cycle candidates: {len(expected)}",
+        *(f'  "{p}" -> "{t}" -> "{p}"' for p, t in expected),
+    ]
+
+
+def test_reciprocal_loop_requires_an_unambiguous_through_path(tmp_path):
+    model = tmp_path / "fork.dot"
+    model.write_text("""digraph {
+        node [shape=circle]; start; ready; done;
+        node [shape=square]; open; retry; accept; decline;
+        start -> open -> ready; ready -> retry -> ready;
+        ready -> {accept decline} -> done;
+    }""")
+    result = render(tmp_path / "drawing", model=model, mode="cycle")
+    assert result.returncode == 1
+    assert "one incoming and one outgoing" in result.stderr and "--mode baseline" in result.stderr
+    assert not (tmp_path / "drawing").exists()

@@ -1,0 +1,454 @@
+{
+  "schema_version": 2,
+  "mode": "baseline",
+  "source_model": "model51.dot",
+  "templates": [
+    {
+      "template": 9,
+      "members": [
+        "p1",
+        "t6",
+        "p3",
+        "t9"
+      ],
+      "relations": [],
+      "forward_chain": [],
+      "proposed": false,
+      "accepted": false,
+      "status": "observed",
+      "reason": "2 viable return orientations",
+      "compliance": "unmet",
+      "checks": {}
+    },
+    {
+      "template": 9,
+      "members": [
+        "p5",
+        "t4",
+        "p3",
+        "t3"
+      ],
+      "relations": [
+        {
+          "type": "SameRow",
+          "nodes": [
+            "p5",
+            "t4",
+            "p3"
+          ]
+        },
+        {
+          "type": "SameColumn",
+          "nodes": [
+            "t4",
+            "t3"
+          ]
+        },
+        {
+          "type": "Above",
+          "nodes": [
+            "t3",
+            "t4"
+          ]
+        }
+      ],
+      "forward_chain": [
+        "p5",
+        "t4",
+        "p3"
+      ],
+      "proposed": false,
+      "accepted": false,
+      "status": "observed",
+      "reason": null,
+      "compliance": "unmet",
+      "checks": {
+        "SameRow ('p5', 't4', 'p3')": false,
+        "SameColumn ('t4', 't3')": false,
+        "Above ('t3', 't4')": false,
+        "left to right ('p5', 't4', 'p3')": false
+      }
+    },
+    {
+      "template": 11,
+      "members": [
+        "p1",
+        "t1",
+        "p2",
+        "t2",
+        "p3",
+        "t9"
+      ],
+      "relations": [
+        {
+          "type": "SameRow",
+          "nodes": [
+            "p1",
+            "t1",
+            "p2",
+            "t2",
+            "p3"
+          ]
+        },
+        {
+          "type": "SameColumn",
+          "nodes": [
+            "p2",
+            "t9"
+          ]
+        },
+        {
+          "type": "Above",
+          "nodes": [
+            "t9",
+            "p2"
+          ]
+        }
+      ],
+      "forward_chain": [
+        "p1",
+        "t1",
+        "p2",
+        "t2",
+        "p3"
+      ],
+      "proposed": false,
+      "accepted": false,
+      "status": "observed",
+      "reason": null,
+      "compliance": "partial",
+      "checks": {
+        "SameRow ('p1', 't1', 'p2', 't2', 'p3')": false,
+        "SameColumn ('p2', 't9')": false,
+        "Above ('t9', 'p2')": false,
+        "left to right ('p1', 't1', 'p2', 't2', 'p3')": true
+      }
+    },
+    {
+      "template": 11,
+      "members": [
+        "p1",
+        "t5",
+        "p5",
+        "t4",
+        "p3",
+        "t9"
+      ],
+      "relations": [],
+      "forward_chain": [],
+      "proposed": false,
+      "accepted": false,
+      "status": "observed",
+      "reason": "2 viable return orientations",
+      "compliance": "unmet",
+      "checks": {}
+    },
+    {
+      "template": 11,
+      "members": [
+        "p3",
+        "t7",
+        "p4",
+        "t8",
+        "p1",
+        "t6"
+      ],
+      "relations": [
+        {
+          "type": "SameRow",
+          "nodes": [
+            "p3",
+            "t7",
+            "p4",
+            "t8",
+            "p1"
+          ]
+        },
+        {
+          "type": "SameColumn",
+          "nodes": [
+            "p4",
+            "t6"
+          ]
+        },
+        {
+          "type": "Above",
+          "nodes": [
+            "t6",
+            "p4"
+          ]
+        }
+      ],
+      "forward_chain": [
+        "p3",
+        "t7",
+        "p4",
+        "t8",
+        "p1"
+      ],
+      "proposed": false,
+      "accepted": false,
+      "status": "observed",
+      "reason": null,
+      "compliance": "unmet",
+      "checks": {
+        "SameRow ('p3', 't7', 'p4', 't8', 'p1')": false,
+        "SameColumn ('p4', 't6')": false,
+        "Above ('t6', 'p4')": false,
+        "left to right ('p3', 't7', 'p4', 't8', 'p1')": false
+      }
+    },
+    {
+      "template": 3,
+      "members": [
+        "p1",
+        "t1",
+        "t5",
+        "t6"
+      ],
+      "relations": [
+        {
+          "type": "SameColumn",
+          "nodes": [
+            "t1",
+            "t5",
+            "t6"
+          ]
+        }
+      ],
+      "forward_chain": [],
+      "proposed": false,
+      "accepted": false,
+      "status": "observed",
+      "reason": null,
+      "compliance": "partial",
+      "checks": {
+        "SameColumn ('t1', 't5', 't6')": false,
+        "left to right ('p1', 't1')": true,
+        "left to right ('p1', 't5')": true,
+        "left to right ('p1', 't6')": true
+      }
+    },
+    {
+      "template": 3,
+      "members": [
+        "p3",
+        "t10",
+        "t3",
+        "t7",
+        "t9"
+      ],
+      "relations": [
+        {
+          "type": "SameColumn",
+          "nodes": [
+            "t10",
+            "t3",
+            "t7",
+            "t9"
+          ]
+        }
+      ],
+      "forward_chain": [],
+      "proposed": false,
+      "accepted": false,
+      "status": "observed",
+      "reason": null,
+      "compliance": "full",
+      "checks": {
+        "SameColumn ('t10', 't3', 't7', 't9')": true,
+        "left to right ('p3', 't10')": true,
+        "left to right ('p3', 't3')": true,
+        "left to right ('p3', 't7')": true,
+        "left to right ('p3', 't9')": true
+      }
+    },
+    {
+      "template": 4,
+      "members": [
+        "p1",
+        "t0",
+        "t8",
+        "t9"
+      ],
+      "relations": [
+        {
+          "type": "SameColumn",
+          "nodes": [
+            "t0",
+            "t8",
+            "t9"
+          ]
+        }
+      ],
+      "forward_chain": [],
+      "proposed": false,
+      "accepted": false,
+      "status": "observed",
+      "reason": null,
+      "compliance": "partial",
+      "checks": {
+        "SameColumn ('t0', 't8', 't9')": false,
+        "left to right ('t0', 'p1')": true,
+        "left to right ('t8', 'p1')": false,
+        "left to right ('t9', 'p1')": false
+      }
+    },
+    {
+      "template": 4,
+      "members": [
+        "p3",
+        "t2",
+        "t4",
+        "t6"
+      ],
+      "relations": [
+        {
+          "type": "SameColumn",
+          "nodes": [
+            "t2",
+            "t4",
+            "t6"
+          ]
+        }
+      ],
+      "forward_chain": [],
+      "proposed": false,
+      "accepted": false,
+      "status": "observed",
+      "reason": null,
+      "compliance": "partial",
+      "checks": {
+        "SameColumn ('t2', 't4', 't6')": false,
+        "left to right ('t2', 'p3')": true,
+        "left to right ('t4', 'p3')": false,
+        "left to right ('t6', 'p3')": true
+      }
+    },
+    {
+      "template": 4,
+      "members": [
+        "p5",
+        "t3",
+        "t5"
+      ],
+      "relations": [
+        {
+          "type": "SameColumn",
+          "nodes": [
+            "t3",
+            "t5"
+          ]
+        }
+      ],
+      "forward_chain": [],
+      "proposed": false,
+      "accepted": false,
+      "status": "observed",
+      "reason": null,
+      "compliance": "partial",
+      "checks": {
+        "SameColumn ('t3', 't5')": false,
+        "left to right ('t3', 'p5')": true,
+        "left to right ('t5', 'p5')": true
+      }
+    },
+    {
+      "template": 2,
+      "members": [
+        "t1",
+        "p2",
+        "t2"
+      ],
+      "relations": [
+        {
+          "type": "SameRow",
+          "nodes": [
+            "t1",
+            "p2",
+            "t2"
+          ]
+        }
+      ],
+      "forward_chain": [
+        "t1",
+        "p2",
+        "t2"
+      ],
+      "proposed": false,
+      "accepted": false,
+      "status": "observed",
+      "reason": null,
+      "compliance": "partial",
+      "checks": {
+        "SameRow ('t1', 'p2', 't2')": false,
+        "left to right ('t1', 'p2', 't2')": true
+      }
+    },
+    {
+      "template": 2,
+      "members": [
+        "t7",
+        "p4",
+        "t8"
+      ],
+      "relations": [
+        {
+          "type": "SameRow",
+          "nodes": [
+            "t7",
+            "p4",
+            "t8"
+          ]
+        }
+      ],
+      "forward_chain": [
+        "t7",
+        "p4",
+        "t8"
+      ],
+      "proposed": false,
+      "accepted": false,
+      "status": "observed",
+      "reason": null,
+      "compliance": "partial",
+      "checks": {
+        "SameRow ('t7', 'p4', 't8')": false,
+        "left to right ('t7', 'p4', 't8')": true
+      }
+    }
+  ],
+  "metrics": {
+    "crossing_pairs": 0,
+    "crossing_events": 0,
+    "length": 3839.8313426672466,
+    "node_bounds": [
+      -0.0001600000000010482,
+      0.00015999999999927184,
+      908.99984,
+      467.00016
+    ],
+    "node_area": 424503.0,
+    "drawing_bounds": [
+      -0.0001600000000010482,
+      0.00015999999999927184,
+      908.99984,
+      538.0
+    ],
+    "drawing_area": 489041.85455999995,
+    "forward": 19,
+    "backward": 3,
+    "vertical": 0,
+    "relaxed": 0,
+    "requested": 0,
+    "satisfied": 0,
+    "violated": 0,
+    "satisfaction_rate": null,
+    "detected": 12,
+    "full": 1,
+    "partial": 7,
+    "unmet": 4,
+    "skipped": 0,
+    "compliance_rate": 0.08333333333333333
+  }
+}

@@ -1,0 +1,6 @@
+digraph side_loop {
+    node [shape=circle]; source; ready; review; done;
+    node [shape=square]; admit; leave; reopen; return;
+    source -> admit -> ready -> leave -> done;
+    ready -> reopen -> review -> return -> ready;
+}

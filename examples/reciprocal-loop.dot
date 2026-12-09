@@ -1,0 +1,6 @@
+digraph retry_example {
+    node [shape=circle]; source; ready; done;
+    node [shape=square]; admit [label="open"]; retry [label="repeat"]; finish [label="close"];
+    source -> admit -> ready -> finish -> done;
+    ready -> retry -> ready;
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": 2,
+  "mode": "baseline",
+  "source_model": "model02.dot",
+  "metrics": {
+    "crossing_pairs": 0,
+    "crossing_events": 0,
+    "length": 995.0925102067646,
+    "node_bounds": [
+      -0.0001600000000010482,
+      -0.0001600000000010482,
+      622.00016,
+      201.99984
+    ],
+    "node_area": 125644.06464000003,
+    "drawing_bounds": [
+      -0.0001600000000010482,
+      -0.0001600000000010482,
+      622.00016,
+      201.99984
+    ],
+    "drawing_area": 125644.06464000003,
+    "forward": 12,
+    "backward": 0,
+    "vertical": 0,
+    "relaxed": 0,
+    "requested": 0,
+    "satisfied": 0,
+    "violated": 0,
+    "satisfaction_rate": null,
+    "detected": 0,
+    "full": 0,
+    "partial": 0,
+    "unmet": 0,
+    "skipped": 0,
+    "compliance_rate": null
+  }
+}

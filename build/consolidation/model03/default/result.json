@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "mode": "constrained",
+  "source_model": "model03.dot",
+  "node_count": 10,
+  "arc_count": 10,
+  "constraints": [],
+  "templates": [
+    {
+      "template": 3,
+      "members": [
+        "p0",
+        "t1",
+        "t3"
+      ],
+      "relations": [
+        {
+          "type": "SameColumn",
+          "nodes": [
+            "t1",
+            "t3"
+          ]
+        }
+      ],
+      "forward_chain": [],
+      "status": "applied",
+      "reason": null,
+      "priority": 0
+    },
+    {
+      "template": 4,
+      "members": [
+        "p3",
+        "t2",
+        "t4"
+      ],
+      "relations": [
+        {
+          "type": "SameColumn",
+          "nodes": [
+            "t2",
+            "t4"
+          ]
+        }
+      ],
+      "forward_chain": [],
+      "status": "applied",
+      "reason": null,
+      "priority": 1
+    },
+    {
+      "template": 1,
+      "members": [
+        "p3",
+        "t5",
+        "p4"
+      ],
+      "relations": [
+        {
+          "type": "SameRow",
+          "nodes": [
+            "p3",
+            "t5",
+            "p4"
+          ]
+        }
+      ],
+      "forward_chain": [
+        "p3",
+        "t5",
+        "p4"
+      ],
+      "status": "applied",
+      "reason": null,
+      "priority": 2
+    },
+    {
+      "template": 2,
+      "members": [
+        "t1",
+        "p1",
+        "t2"
+      ],
+      "relations": [
+        {
+          "type": "SameRow",
+          "nodes": [
+            "t1",
+            "p1",
+            "t2"
+          ]
+        }
+      ],
+      "forward_chain": [
+        "t1",
+        "p1",
+        "t2"
+      ],
+      "status": "applied",
+      "reason": null,
+      "priority": 3
+    },
+    {
+      "template": 2,
+      "members": [
+        "t3",
+        "p2",
+        "t4"
+      ],
+      "relations": [
+        {
+          "type": "SameRow",
+          "nodes": [
+            "t3",
+            "p2",
+            "t4"
+          ]
+        }
+      ],
+      "forward_chain": [
+        "t3",
+        "p2",
+        "t4"
+      ],
+      "status": "applied",
+      "reason": null,
+      "priority": 4
+    }
+  ],
+  "relaxed_arcs": [],
+  "validation": {
+    "topology": true,
+    "geometry": true,
+    "sampled_clearance": true,
+    "mandatory_relations": true,
+    "applied_templates": true
+  },
+  "warnings": []
+}

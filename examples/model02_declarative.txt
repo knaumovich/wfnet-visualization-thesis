@@ -1,0 +1,3 @@
+t3 jest nad t4.
+p4 jest na prawo od p0.
+W jednym wierszu: p0, p1, p4.

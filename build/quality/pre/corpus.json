@@ -1,0 +1,2603 @@
+{
+  "python": "3.12.3",
+  "graphviz": "dot - graphviz version 2.43.0 (0)",
+  "flatness_bp": 0.1,
+  "totals": {
+    "baseline": {
+      "crossing_pairs": 7,
+      "crossing_events": 7,
+      "length": 48663.05880157198,
+      "node_area": 6912146.073600922,
+      "drawing_area": 7252028.30751816,
+      "backward": 17,
+      "vertical": 0,
+      "requested": 0,
+      "satisfied": 0,
+      "detected": 0,
+      "full": 0,
+      "partial": 0,
+      "unmet": 0,
+      "skipped": 0,
+      "success": 20,
+      "seconds": 1.0963366299947666
+    },
+    "default": {
+      "crossing_pairs": 57,
+      "crossing_events": 57,
+      "length": 55550.3815428448,
+      "node_area": 7211544.435200717,
+      "drawing_area": 7211544.435200717,
+      "backward": 28,
+      "vertical": 0,
+      "requested": 0,
+      "satisfied": 0,
+      "detected": 220,
+      "full": 178,
+      "partial": 0,
+      "unmet": 42,
+      "skipped": 42,
+      "success": 20,
+      "seconds": 3.4063776889852306
+    },
+    "instructed": {
+      "crossing_pairs": 73,
+      "crossing_events": 73,
+      "length": 56946.55351032137,
+      "node_area": 7465864.035840615,
+      "drawing_area": 7465864.035840615,
+      "backward": 28,
+      "vertical": 0,
+      "requested": 20,
+      "satisfied": 20,
+      "detected": 220,
+      "full": 177,
+      "partial": 0,
+      "unmet": 43,
+      "skipped": 43,
+      "success": 20,
+      "seconds": 3.394628376008768
+    }
+  },
+  "models": [
+    {
+      "model": "model01",
+      "cyclic": false,
+      "places": 15,
+      "transitions": 20,
+      "arcs": 40,
+      "instruction": "Umieść t3 nad t0.",
+      "baseline": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.05660732600154006,
+        "metrics": {
+          "crossing_pairs": 0,
+          "crossing_events": 0,
+          "length": 2842.86804682236,
+          "node_bounds": [
+            -0.0001600000000010482,
+            -0.0001600000000010482,
+            816.00016,
+            482.99984
+          ],
+          "node_area": 394128.15456000005,
+          "drawing_bounds": [
+            -0.0001600000000010482,
+            -0.0001600000000010482,
+            816.00016,
+            482.99984
+          ],
+          "drawing_area": 394128.15456000005,
+          "forward": 40,
+          "backward": 0,
+          "vertical": 0,
+          "relaxed": 0,
+          "requested": 0,
+          "satisfied": 0,
+          "violated": 0,
+          "satisfaction_rate": null,
+          "detected": 0,
+          "full": 0,
+          "partial": 0,
+          "unmet": 0,
+          "skipped": 0,
+          "compliance_rate": null
+        },
+        "geometry": true
+      },
+      "default": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.5116866619973734,
+        "metrics": {
+          "crossing_pairs": 0,
+          "crossing_events": 0,
+          "length": 3126.8968397273543,
+          "node_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            852.00016,
+            488.99984
+          ],
+          "node_area": 426408.15648000006,
+          "drawing_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            852.00016,
+            488.99984
+          ],
+          "drawing_area": 426408.15648000006,
+          "forward": 40,
+          "backward": 0,
+          "vertical": 0,
+          "relaxed": 0,
+          "requested": 0,
+          "satisfied": 0,
+          "violated": 0,
+          "satisfaction_rate": null,
+          "detected": 14,
+          "full": 14,
+          "partial": 0,
+          "unmet": 0,
+          "skipped": 0,
+          "compliance_rate": 1.0
+        },
+        "geometry": true,
+        "selected": null
+      },
+      "instructed": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.5139446610010054,
+        "metrics": {
+          "crossing_pairs": 5,
+          "crossing_events": 5,
+          "length": 3567.4043969948716,
+          "node_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            852.00016,
+            488.99984
+          ],
+          "node_area": 426408.15648000006,
+          "drawing_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            852.00016,
+            488.99984
+          ],
+          "drawing_area": 426408.15648000006,
+          "forward": 40,
+          "backward": 0,
+          "vertical": 0,
+          "relaxed": 0,
+          "requested": 1,
+          "satisfied": 1,
+          "violated": 0,
+          "satisfaction_rate": 1.0,
+          "detected": 14,
+          "full": 14,
+          "partial": 0,
+          "unmet": 0,
+          "skipped": 0,
+          "compliance_rate": 1.0
+        },
+        "geometry": true,
+        "selected": null
+      }
+    },
+    {
+      "model": "model02",
+      "cyclic": false,
+      "places": 5,
+      "transitions": 6,
+      "arcs": 12,
+      "instruction": "Umieść t4 nad t3.",
+      "baseline": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.05029594099687529,
+        "metrics": {
+          "crossing_pairs": 0,
+          "crossing_events": 0,
+          "length": 995.0925102067646,
+          "node_bounds": [
+            -0.0001600000000010482,
+            -0.0001600000000010482,
+            622.00016,
+            201.99984
+          ],
+          "node_area": 125644.06464000003,
+          "drawing_bounds": [
+            -0.0001600000000010482,
+            -0.0001600000000010482,
+            622.00016,
+            201.99984
+          ],
+          "drawing_area": 125644.06464000003,
+          "forward": 12,
+          "backward": 0,
+          "vertical": 0,
+          "relaxed": 0,
+          "requested": 0,
+          "satisfied": 0,
+          "violated": 0,
+          "satisfaction_rate": null,
+          "detected": 0,
+          "full": 0,
+          "partial": 0,
+          "unmet": 0,
+          "skipped": 0,
+          "compliance_rate": null
+        },
+        "geometry": true
+      },
+      "default": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.112521333998302,
+        "metrics": {
+          "crossing_pairs": 0,
+          "crossing_events": 0,
+          "length": 1084.867597005377,
+          "node_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            644.00016,
+            201.99984
+          ],
+          "node_area": 134128.06464000003,
+          "drawing_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            644.00016,
+            201.99984
+          ],
+          "drawing_area": 134128.06464000003,
+          "forward": 12,
+          "backward": 0,
+          "vertical": 0,
+          "relaxed": 0,
+          "requested": 0,
+          "satisfied": 0,
+          "violated": 0,
+          "satisfaction_rate": null,
+          "detected": 6,
+          "full": 6,
+          "partial": 0,
+          "unmet": 0,
+          "skipped": 0,
+          "compliance_rate": 1.0
+        },
+        "geometry": true,
+        "selected": null
+      },
+      "instructed": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.11312892800197005,
+        "metrics": {
+          "crossing_pairs": 0,
+          "crossing_events": 0,
+          "length": 1084.867597005377,
+          "node_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            644.00016,
+            201.99984
+          ],
+          "node_area": 134128.06464000003,
+          "drawing_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            644.00016,
+            201.99984
+          ],
+          "drawing_area": 134128.06464000003,
+          "forward": 12,
+          "backward": 0,
+          "vertical": 0,
+          "relaxed": 0,
+          "requested": 1,
+          "satisfied": 1,
+          "violated": 0,
+          "satisfaction_rate": 1.0,
+          "detected": 6,
+          "full": 6,
+          "partial": 0,
+          "unmet": 0,
+          "skipped": 0,
+          "compliance_rate": 1.0
+        },
+        "geometry": true,
+        "selected": null
+      }
+    },
+    {
+      "model": "model03",
+      "cyclic": false,
+      "places": 5,
+      "transitions": 5,
+      "arcs": 10,
+      "instruction": "Umieść t3 nad t1.",
+      "baseline": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.050144994998845505,
+        "metrics": {
+          "crossing_pairs": 0,
+          "crossing_events": 0,
+          "length": 633.297084763061,
+          "node_bounds": [
+            -0.0001600000000010482,
+            -0.0001600000000010482,
+            622.00016,
+            127.00016
+          ],
+          "node_area": 78994.2396801024,
+          "drawing_bounds": [
+            -0.0001600000000010482,
+            -0.0001600000000010482,
+            622.00016,
+            127.00016
+          ],
+          "drawing_area": 78994.2396801024,
+          "forward": 10,
+          "backward": 0,
+          "vertical": 0,
+          "relaxed": 0,
+          "requested": 0,
+          "satisfied": 0,
+          "violated": 0,
+          "satisfaction_rate": null,
+          "detected": 0,
+          "full": 0,
+          "partial": 0,
+          "unmet": 0,
+          "skipped": 0,
+          "compliance_rate": null
+        },
+        "geometry": true
+      },
+      "default": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.08041989000048488,
+        "metrics": {
+          "crossing_pairs": 0,
+          "crossing_events": 0,
+          "length": 702.504490913736,
+          "node_bounds": [
+            -20.00016,
+            3.999839999999999,
+            644.00016,
+            125.00016
+          ],
+          "node_area": 80344.2512001024,
+          "drawing_bounds": [
+            -20.00016,
+            3.999839999999999,
+            644.00016,
+            125.00016
+          ],
+          "drawing_area": 80344.2512001024,
+          "forward": 10,
+          "backward": 0,
+          "vertical": 0,
+          "relaxed": 0,
+          "requested": 0,
+          "satisfied": 0,
+          "violated": 0,
+          "satisfaction_rate": null,
+          "detected": 5,
+          "full": 5,
+          "partial": 0,
+          "unmet": 0,
+          "skipped": 0,
+          "compliance_rate": 1.0
+        },
+        "geometry": true,
+        "selected": null
+      },
+      "instructed": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.08174927400250454,
+        "metrics": {
+          "crossing_pairs": 0,
+          "crossing_events": 0,
+          "length": 702.504490913736,
+          "node_bounds": [
+            -20.00016,
+            3.999839999999999,
+            644.00016,
+            125.00016
+          ],
+          "node_area": 80344.2512001024,
+          "drawing_bounds": [
+            -20.00016,
+            3.999839999999999,
+            644.00016,
+            125.00016
+          ],
+          "drawing_area": 80344.2512001024,
+          "forward": 10,
+          "backward": 0,
+          "vertical": 0,
+          "relaxed": 0,
+          "requested": 1,
+          "satisfied": 1,
+          "violated": 0,
+          "satisfaction_rate": 1.0,
+          "detected": 5,
+          "full": 5,
+          "partial": 0,
+          "unmet": 0,
+          "skipped": 0,
+          "compliance_rate": 1.0
+        },
+        "geometry": true,
+        "selected": null
+      }
+    },
+    {
+      "model": "model05",
+      "cyclic": true,
+      "places": 7,
+      "transitions": 6,
+      "arcs": 14,
+      "instruction": "Umieść p4 nad p5.",
+      "baseline": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.05097806599951582,
+        "metrics": {
+          "crossing_pairs": 0,
+          "crossing_events": 0,
+          "length": 1125.34707827179,
+          "node_bounds": [
+            -0.0001600000000010482,
+            0.00015999999999927184,
+            816.00016,
+            208.00016
+          ],
+          "node_area": 169728.06656,
+          "drawing_bounds": [
+            -0.0001600000000010482,
+            0.00015999999999927184,
+            816.00016,
+            208.00016
+          ],
+          "drawing_area": 169728.06656,
+          "forward": 13,
+          "backward": 1,
+          "vertical": 0,
+          "relaxed": 0,
+          "requested": 0,
+          "satisfied": 0,
+          "violated": 0,
+          "satisfaction_rate": null,
+          "detected": 0,
+          "full": 0,
+          "partial": 0,
+          "unmet": 0,
+          "skipped": 0,
+          "compliance_rate": null
+        },
+        "geometry": true
+      },
+      "default": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.08630794000055175,
+        "metrics": {
+          "crossing_pairs": 0,
+          "crossing_events": 0,
+          "length": 1097.942951238698,
+          "node_bounds": [
+            -20.00016,
+            -4.000160000000001,
+            852.00016,
+            203.99984
+          ],
+          "node_area": 181376.06656,
+          "drawing_bounds": [
+            -20.00016,
+            -4.000160000000001,
+            852.00016,
+            203.99984
+          ],
+          "drawing_area": 181376.06656,
+          "forward": 12,
+          "backward": 2,
+          "vertical": 0,
+          "relaxed": 2,
+          "requested": 0,
+          "satisfied": 0,
+          "violated": 0,
+          "satisfaction_rate": null,
+          "detected": 6,
+          "full": 4,
+          "partial": 0,
+          "unmet": 2,
+          "skipped": 2,
+          "compliance_rate": 0.6666666666666666
+        },
+        "geometry": true,
+        "selected": null
+      },
+      "instructed": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.08835337400159915,
+        "metrics": {
+          "crossing_pairs": 1,
+          "crossing_events": 1,
+          "length": 1201.4865202995927,
+          "node_bounds": [
+            -20.00016,
+            -4.000160000000001,
+            852.00016,
+            264.99984
+          ],
+          "node_area": 234568.08608000004,
+          "drawing_bounds": [
+            -20.00016,
+            -4.000160000000001,
+            852.00016,
+            264.99984
+          ],
+          "drawing_area": 234568.08608000004,
+          "forward": 12,
+          "backward": 2,
+          "vertical": 0,
+          "relaxed": 2,
+          "requested": 1,
+          "satisfied": 1,
+          "violated": 0,
+          "satisfaction_rate": 1.0,
+          "detected": 6,
+          "full": 4,
+          "partial": 0,
+          "unmet": 2,
+          "skipped": 2,
+          "compliance_rate": 0.6666666666666666
+        },
+        "geometry": true,
+        "selected": null
+      }
+    },
+    {
+      "model": "model06",
+      "cyclic": true,
+      "places": 7,
+      "transitions": 6,
+      "arcs": 14,
+      "instruction": "Umieść p2 nad p4.",
+      "baseline": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.05386973699933151,
+        "metrics": {
+          "crossing_pairs": 0,
+          "crossing_events": 0,
+          "length": 1092.8698363156502,
+          "node_bounds": [
+            -0.0001600000000010482,
+            0.00015999999999927184,
+            816.00016,
+            166.00016
+          ],
+          "node_area": 135456.05312000003,
+          "drawing_bounds": [
+            -0.0001600000000010482,
+            0.00015999999999927184,
+            816.00016,
+            166.00016
+          ],
+          "drawing_area": 135456.05312000003,
+          "forward": 13,
+          "backward": 1,
+          "vertical": 0,
+          "relaxed": 0,
+          "requested": 0,
+          "satisfied": 0,
+          "violated": 0,
+          "satisfaction_rate": null,
+          "detected": 0,
+          "full": 0,
+          "partial": 0,
+          "unmet": 0,
+          "skipped": 0,
+          "compliance_rate": null
+        },
+        "geometry": true
+      },
+      "default": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.09385190499961027,
+        "metrics": {
+          "crossing_pairs": 0,
+          "crossing_events": 0,
+          "length": 1037.3302956295315,
+          "node_bounds": [
+            -20.00016,
+            -4.000160000000001,
+            852.00016,
+            179.99984
+          ],
+          "node_area": 160448.05888000003,
+          "drawing_bounds": [
+            -20.00016,
+            -4.000160000000001,
+            852.00016,
+            179.99984
+          ],
+          "drawing_area": 160448.05888000003,
+          "forward": 12,
+          "backward": 2,
+          "vertical": 0,
+          "relaxed": 2,
+          "requested": 0,
+          "satisfied": 0,
+          "violated": 0,
+          "satisfaction_rate": null,
+          "detected": 8,
+          "full": 6,
+          "partial": 0,
+          "unmet": 2,
+          "skipped": 2,
+          "compliance_rate": 0.75
+        },
+        "geometry": true,
+        "selected": null
+      },
+      "instructed": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.09075513400239288,
+        "metrics": {
+          "crossing_pairs": 0,
+          "crossing_events": 0,
+          "length": 1172.1371004134073,
+          "node_bounds": [
+            -20.00016,
+            -4.000160000000001,
+            852.00016,
+            305.99984
+          ],
+          "node_area": 270320.09920000006,
+          "drawing_bounds": [
+            -20.00016,
+            -4.000160000000001,
+            852.00016,
+            305.99984
+          ],
+          "drawing_area": 270320.09920000006,
+          "forward": 12,
+          "backward": 2,
+          "vertical": 0,
+          "relaxed": 2,
+          "requested": 1,
+          "satisfied": 1,
+          "violated": 0,
+          "satisfaction_rate": 1.0,
+          "detected": 8,
+          "full": 5,
+          "partial": 0,
+          "unmet": 3,
+          "skipped": 3,
+          "compliance_rate": 0.625
+        },
+        "geometry": true,
+        "selected": null
+      }
+    },
+    {
+      "model": "model08",
+      "cyclic": false,
+      "places": 9,
+      "transitions": 6,
+      "arcs": 16,
+      "instruction": "Umieść p3 nad p1.",
+      "baseline": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.061311166999075795,
+        "metrics": {
+          "crossing_pairs": 0,
+          "crossing_events": 0,
+          "length": 1504.4460691557474,
+          "node_bounds": [
+            -0.0001600000000010482,
+            -0.0001600000000010482,
+            824.00016,
+            224.00016
+          ],
+          "node_area": 184576.3353601024,
+          "drawing_bounds": [
+            -0.0001600000000010482,
+            -0.0001600000000010482,
+            824.00016,
+            224.00016
+          ],
+          "drawing_area": 184576.3353601024,
+          "forward": 16,
+          "backward": 0,
+          "vertical": 0,
+          "relaxed": 0,
+          "requested": 0,
+          "satisfied": 0,
+          "violated": 0,
+          "satisfaction_rate": null,
+          "detected": 0,
+          "full": 0,
+          "partial": 0,
+          "unmet": 0,
+          "skipped": 0,
+          "compliance_rate": null
+        },
+        "geometry": true
+      },
+      "default": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.10125766600322095,
+        "metrics": {
+          "crossing_pairs": 0,
+          "crossing_events": 0,
+          "length": 1615.9096067853475,
+          "node_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            852.00016,
+            224.00016
+          ],
+          "node_area": 195328.3507201024,
+          "drawing_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            852.00016,
+            224.00016
+          ],
+          "drawing_area": 195328.3507201024,
+          "forward": 16,
+          "backward": 0,
+          "vertical": 0,
+          "relaxed": 0,
+          "requested": 0,
+          "satisfied": 0,
+          "violated": 0,
+          "satisfaction_rate": null,
+          "detected": 5,
+          "full": 5,
+          "partial": 0,
+          "unmet": 0,
+          "skipped": 0,
+          "compliance_rate": 1.0
+        },
+        "geometry": true,
+        "selected": null
+      },
+      "instructed": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.09966871900178376,
+        "metrics": {
+          "crossing_pairs": 0,
+          "crossing_events": 0,
+          "length": 1615.9096067853475,
+          "node_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            852.00016,
+            224.00016
+          ],
+          "node_area": 195328.3507201024,
+          "drawing_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            852.00016,
+            224.00016
+          ],
+          "drawing_area": 195328.3507201024,
+          "forward": 16,
+          "backward": 0,
+          "vertical": 0,
+          "relaxed": 0,
+          "requested": 1,
+          "satisfied": 1,
+          "violated": 0,
+          "satisfaction_rate": 1.0,
+          "detected": 5,
+          "full": 5,
+          "partial": 0,
+          "unmet": 0,
+          "skipped": 0,
+          "compliance_rate": 1.0
+        },
+        "geometry": true,
+        "selected": null
+      }
+    },
+    {
+      "model": "model09",
+      "cyclic": false,
+      "places": 10,
+      "transitions": 7,
+      "arcs": 18,
+      "instruction": "Umieść p6 nad p5.",
+      "baseline": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.05344010100088781,
+        "metrics": {
+          "crossing_pairs": 0,
+          "crossing_events": 0,
+          "length": 1154.78260089386,
+          "node_bounds": [
+            -0.0001600000000010482,
+            -0.0001600000000010482,
+            1010.00016,
+            127.00016
+          ],
+          "node_area": 128270.3638401024,
+          "drawing_bounds": [
+            -0.0001600000000010482,
+            -0.0001600000000010482,
+            1010.00016,
+            127.00016
+          ],
+          "drawing_area": 128270.3638401024,
+          "forward": 18,
+          "backward": 0,
+          "vertical": 0,
+          "relaxed": 0,
+          "requested": 0,
+          "satisfied": 0,
+          "violated": 0,
+          "satisfaction_rate": null,
+          "detected": 0,
+          "full": 0,
+          "partial": 0,
+          "unmet": 0,
+          "skipped": 0,
+          "compliance_rate": null
+        },
+        "geometry": true
+      },
+      "default": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.09887456199794542,
+        "metrics": {
+          "crossing_pairs": 0,
+          "crossing_events": 0,
+          "length": 1277.7608968797836,
+          "node_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            1060.00016,
+            127.00016
+          ],
+          "node_area": 137160.3862401024,
+          "drawing_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            1060.00016,
+            127.00016
+          ],
+          "drawing_area": 137160.3862401024,
+          "forward": 18,
+          "backward": 0,
+          "vertical": 0,
+          "relaxed": 0,
+          "requested": 0,
+          "satisfied": 0,
+          "violated": 0,
+          "satisfaction_rate": null,
+          "detected": 8,
+          "full": 8,
+          "partial": 0,
+          "unmet": 0,
+          "skipped": 0,
+          "compliance_rate": 1.0
+        },
+        "geometry": true,
+        "selected": null
+      },
+      "instructed": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.10106278599778307,
+        "metrics": {
+          "crossing_pairs": 0,
+          "crossing_events": 0,
+          "length": 1277.7608968797836,
+          "node_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            1060.00016,
+            127.00016
+          ],
+          "node_area": 137160.3862401024,
+          "drawing_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            1060.00016,
+            127.00016
+          ],
+          "drawing_area": 137160.3862401024,
+          "forward": 18,
+          "backward": 0,
+          "vertical": 0,
+          "relaxed": 0,
+          "requested": 1,
+          "satisfied": 1,
+          "violated": 0,
+          "satisfaction_rate": 1.0,
+          "detected": 8,
+          "full": 8,
+          "partial": 0,
+          "unmet": 0,
+          "skipped": 0,
+          "compliance_rate": 1.0
+        },
+        "geometry": true,
+        "selected": null
+      }
+    },
+    {
+      "model": "model24",
+      "cyclic": true,
+      "places": 5,
+      "transitions": 5,
+      "arcs": 10,
+      "instruction": "Umieść t1 nad t4.",
+      "baseline": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.05520541299847537,
+        "metrics": {
+          "crossing_pairs": 0,
+          "crossing_events": 0,
+          "length": 1082.4257239613228,
+          "node_bounds": [
+            -0.0001600000000010482,
+            29.00016,
+            714.99984,
+            198.00016
+          ],
+          "node_area": 120835.0,
+          "drawing_bounds": [
+            -0.0001600000000010482,
+            0.0,
+            714.99984,
+            198.00016
+          ],
+          "drawing_area": 141570.1144,
+          "forward": 9,
+          "backward": 1,
+          "vertical": 0,
+          "relaxed": 0,
+          "requested": 0,
+          "satisfied": 0,
+          "violated": 0,
+          "satisfaction_rate": null,
+          "detected": 0,
+          "full": 0,
+          "partial": 0,
+          "unmet": 0,
+          "skipped": 0,
+          "compliance_rate": null
+        },
+        "geometry": true
+      },
+      "default": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.08887758999844664,
+        "metrics": {
+          "crossing_pairs": 2,
+          "crossing_events": 2,
+          "length": 1181.5129132778352,
+          "node_bounds": [
+            -20.00016,
+            29.00016,
+            535.99984,
+            198.00016
+          ],
+          "node_area": 93964.0,
+          "drawing_bounds": [
+            -20.00016,
+            29.00016,
+            535.99984,
+            198.00016
+          ],
+          "drawing_area": 93964.0,
+          "forward": 9,
+          "backward": 1,
+          "vertical": 0,
+          "relaxed": 1,
+          "requested": 0,
+          "satisfied": 0,
+          "violated": 0,
+          "satisfaction_rate": null,
+          "detected": 4,
+          "full": 2,
+          "partial": 0,
+          "unmet": 2,
+          "skipped": 2,
+          "compliance_rate": 0.5
+        },
+        "geometry": true,
+        "selected": null
+      },
+      "instructed": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.09649136600273778,
+        "metrics": {
+          "crossing_pairs": 2,
+          "crossing_events": 2,
+          "length": 1181.5129132778352,
+          "node_bounds": [
+            -20.00016,
+            29.00016,
+            535.99984,
+            198.00016
+          ],
+          "node_area": 93964.0,
+          "drawing_bounds": [
+            -20.00016,
+            29.00016,
+            535.99984,
+            198.00016
+          ],
+          "drawing_area": 93964.0,
+          "forward": 9,
+          "backward": 1,
+          "vertical": 0,
+          "relaxed": 1,
+          "requested": 1,
+          "satisfied": 1,
+          "violated": 0,
+          "satisfaction_rate": 1.0,
+          "detected": 4,
+          "full": 2,
+          "partial": 0,
+          "unmet": 2,
+          "skipped": 2,
+          "compliance_rate": 0.5
+        },
+        "geometry": true,
+        "selected": null
+      }
+    },
+    {
+      "model": "model30",
+      "cyclic": true,
+      "places": 6,
+      "transitions": 7,
+      "arcs": 14,
+      "instruction": "Umieść t6 nad t4.",
+      "baseline": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.05647664700154564,
+        "metrics": {
+          "crossing_pairs": 0,
+          "crossing_events": 0,
+          "length": 1841.0543778077515,
+          "node_bounds": [
+            -0.0001600000000010482,
+            29.00016,
+            714.99984,
+            380.00016
+          ],
+          "node_area": 250965.0,
+          "drawing_bounds": [
+            -0.0001600000000010482,
+            0.0,
+            714.99984,
+            380.00016
+          ],
+          "drawing_area": 271700.1144,
+          "forward": 12,
+          "backward": 2,
+          "vertical": 0,
+          "relaxed": 0,
+          "requested": 0,
+          "satisfied": 0,
+          "violated": 0,
+          "satisfaction_rate": null,
+          "detected": 0,
+          "full": 0,
+          "partial": 0,
+          "unmet": 0,
+          "skipped": 0,
+          "compliance_rate": null
+        },
+        "geometry": true
+      },
+      "default": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.0929548509993765,
+        "metrics": {
+          "crossing_pairs": 8,
+          "crossing_events": 8,
+          "length": 1949.2286338037316,
+          "node_bounds": [
+            -20.00016,
+            29.00016,
+            535.99984,
+            380.00016
+          ],
+          "node_area": 195156.0,
+          "drawing_bounds": [
+            -20.00016,
+            29.00016,
+            535.99984,
+            380.00016
+          ],
+          "drawing_area": 195156.0,
+          "forward": 12,
+          "backward": 2,
+          "vertical": 0,
+          "relaxed": 2,
+          "requested": 0,
+          "satisfied": 0,
+          "violated": 0,
+          "satisfaction_rate": null,
+          "detected": 6,
+          "full": 2,
+          "partial": 0,
+          "unmet": 4,
+          "skipped": 4,
+          "compliance_rate": 0.3333333333333333
+        },
+        "geometry": true,
+        "selected": null
+      },
+      "instructed": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.08925412399912602,
+        "metrics": {
+          "crossing_pairs": 8,
+          "crossing_events": 8,
+          "length": 1949.2286338037316,
+          "node_bounds": [
+            -20.00016,
+            29.00016,
+            535.99984,
+            380.00016
+          ],
+          "node_area": 195156.0,
+          "drawing_bounds": [
+            -20.00016,
+            29.00016,
+            535.99984,
+            380.00016
+          ],
+          "drawing_area": 195156.0,
+          "forward": 12,
+          "backward": 2,
+          "vertical": 0,
+          "relaxed": 2,
+          "requested": 1,
+          "satisfied": 1,
+          "violated": 0,
+          "satisfaction_rate": 1.0,
+          "detected": 6,
+          "full": 2,
+          "partial": 0,
+          "unmet": 4,
+          "skipped": 4,
+          "compliance_rate": 0.3333333333333333
+        },
+        "geometry": true,
+        "selected": null
+      }
+    },
+    {
+      "model": "model41",
+      "cyclic": false,
+      "places": 12,
+      "transitions": 10,
+      "arcs": 24,
+      "instruction": "Umieść t6 nad t5.",
+      "baseline": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.05258707200118806,
+        "metrics": {
+          "crossing_pairs": 0,
+          "crossing_events": 0,
+          "length": 1960.4439244462276,
+          "node_bounds": [
+            -0.0001600000000010482,
+            -0.0001600000000010482,
+            1398.00016,
+            216.00016
+          ],
+          "node_area": 301968.5164801024,
+          "drawing_bounds": [
+            -0.0001600000000010482,
+            -0.0001600000000010482,
+            1398.00016,
+            216.00016
+          ],
+          "drawing_area": 301968.5164801024,
+          "forward": 24,
+          "backward": 0,
+          "vertical": 0,
+          "relaxed": 0,
+          "requested": 0,
+          "satisfied": 0,
+          "violated": 0,
+          "satisfaction_rate": null,
+          "detected": 0,
+          "full": 0,
+          "partial": 0,
+          "unmet": 0,
+          "skipped": 0,
+          "compliance_rate": null
+        },
+        "geometry": true
+      },
+      "default": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.1104878429978271,
+        "metrics": {
+          "crossing_pairs": 0,
+          "crossing_events": 0,
+          "length": 2147.076108827139,
+          "node_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            1476.00016,
+            216.00016
+          ],
+          "node_area": 323136.5478401024,
+          "drawing_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            1476.00016,
+            216.00016
+          ],
+          "drawing_area": 323136.5478401024,
+          "forward": 24,
+          "backward": 0,
+          "vertical": 0,
+          "relaxed": 0,
+          "requested": 0,
+          "satisfied": 0,
+          "violated": 0,
+          "satisfaction_rate": null,
+          "detected": 11,
+          "full": 10,
+          "partial": 0,
+          "unmet": 1,
+          "skipped": 1,
+          "compliance_rate": 0.9090909090909091
+        },
+        "geometry": true,
+        "selected": null
+      },
+      "instructed": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.11557410000023083,
+        "metrics": {
+          "crossing_pairs": 2,
+          "crossing_events": 2,
+          "length": 2241.3350027195875,
+          "node_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            1476.00016,
+            216.00016
+          ],
+          "node_area": 323136.5478401024,
+          "drawing_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            1476.00016,
+            216.00016
+          ],
+          "drawing_area": 323136.5478401024,
+          "forward": 24,
+          "backward": 0,
+          "vertical": 0,
+          "relaxed": 0,
+          "requested": 1,
+          "satisfied": 1,
+          "violated": 0,
+          "satisfaction_rate": 1.0,
+          "detected": 11,
+          "full": 10,
+          "partial": 0,
+          "unmet": 1,
+          "skipped": 1,
+          "compliance_rate": 0.9090909090909091
+        },
+        "geometry": true,
+        "selected": null
+      }
+    },
+    {
+      "model": "model42",
+      "cyclic": false,
+      "places": 9,
+      "transitions": 10,
+      "arcs": 25,
+      "instruction": "Umieść t2 nad t1.",
+      "baseline": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.05174322899983963,
+        "metrics": {
+          "crossing_pairs": 5,
+          "crossing_events": 5,
+          "length": 1944.248089518689,
+          "node_bounds": [
+            -0.0001600000000010482,
+            -0.0001600000000010482,
+            816.00016,
+            301.00016
+          ],
+          "node_area": 245616.3574401024,
+          "drawing_bounds": [
+            -0.0001600000000010482,
+            -0.0001600000000010482,
+            816.00016,
+            301.00016
+          ],
+          "drawing_area": 245616.3574401024,
+          "forward": 25,
+          "backward": 0,
+          "vertical": 0,
+          "relaxed": 0,
+          "requested": 0,
+          "satisfied": 0,
+          "violated": 0,
+          "satisfaction_rate": null,
+          "detected": 0,
+          "full": 0,
+          "partial": 0,
+          "unmet": 0,
+          "skipped": 0,
+          "compliance_rate": null
+        },
+        "geometry": true
+      },
+      "default": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.10732279299918446,
+        "metrics": {
+          "crossing_pairs": 5,
+          "crossing_events": 5,
+          "length": 2098.2146430143266,
+          "node_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            852.00016,
+            301.00016
+          ],
+          "node_area": 262472.3753601024,
+          "drawing_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            852.00016,
+            301.00016
+          ],
+          "drawing_area": 262472.3753601024,
+          "forward": 25,
+          "backward": 0,
+          "vertical": 0,
+          "relaxed": 0,
+          "requested": 0,
+          "satisfied": 0,
+          "violated": 0,
+          "satisfaction_rate": null,
+          "detected": 13,
+          "full": 13,
+          "partial": 0,
+          "unmet": 0,
+          "skipped": 0,
+          "compliance_rate": 1.0
+        },
+        "geometry": true,
+        "selected": null
+      },
+      "instructed": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.11012978299913811,
+        "metrics": {
+          "crossing_pairs": 6,
+          "crossing_events": 6,
+          "length": 2193.835075262633,
+          "node_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            852.00016,
+            301.00016
+          ],
+          "node_area": 262472.3753601024,
+          "drawing_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            852.00016,
+            301.00016
+          ],
+          "drawing_area": 262472.3753601024,
+          "forward": 25,
+          "backward": 0,
+          "vertical": 0,
+          "relaxed": 0,
+          "requested": 1,
+          "satisfied": 1,
+          "violated": 0,
+          "satisfaction_rate": 1.0,
+          "detected": 13,
+          "full": 13,
+          "partial": 0,
+          "unmet": 0,
+          "skipped": 0,
+          "compliance_rate": 1.0
+        },
+        "geometry": true,
+        "selected": null
+      }
+    },
+    {
+      "model": "model43",
+      "cyclic": true,
+      "places": 11,
+      "transitions": 13,
+      "arcs": 31,
+      "instruction": "Umieść t4 nad t3.",
+      "baseline": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.05615455500083044,
+        "metrics": {
+          "crossing_pairs": 1,
+          "crossing_events": 1,
+          "length": 4284.536045956529,
+          "node_bounds": [
+            -0.0001600000000010482,
+            -0.0001600000000010482,
+            1204.00016,
+            495.00016
+          ],
+          "node_area": 595980.5436801024,
+          "drawing_bounds": [
+            -0.0001600000000010482,
+            -0.0001600000000010482,
+            1204.00016,
+            562.0
+          ],
+          "drawing_area": 676648.3724800514,
+          "forward": 27,
+          "backward": 4,
+          "vertical": 0,
+          "relaxed": 0,
+          "requested": 0,
+          "satisfied": 0,
+          "violated": 0,
+          "satisfaction_rate": null,
+          "detected": 0,
+          "full": 0,
+          "partial": 0,
+          "unmet": 0,
+          "skipped": 0,
+          "compliance_rate": null
+        },
+        "geometry": true
+      },
+      "default": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.14207971900032135,
+        "metrics": {
+          "crossing_pairs": 16,
+          "crossing_events": 16,
+          "length": 5323.0257383706585,
+          "node_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            852.00016,
+            630.99984
+          ],
+          "node_area": 550232.20192,
+          "drawing_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            852.00016,
+            630.99984
+          ],
+          "drawing_area": 550232.20192,
+          "forward": 24,
+          "backward": 7,
+          "vertical": 0,
+          "relaxed": 7,
+          "requested": 0,
+          "satisfied": 0,
+          "violated": 0,
+          "satisfaction_rate": null,
+          "detected": 19,
+          "full": 13,
+          "partial": 0,
+          "unmet": 6,
+          "skipped": 6,
+          "compliance_rate": 0.6842105263157895
+        },
+        "geometry": true,
+        "selected": null
+      },
+      "instructed": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.14310307200139505,
+        "metrics": {
+          "crossing_pairs": 16,
+          "crossing_events": 16,
+          "length": 5323.0257383706585,
+          "node_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            852.00016,
+            630.99984
+          ],
+          "node_area": 550232.20192,
+          "drawing_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            852.00016,
+            630.99984
+          ],
+          "drawing_area": 550232.20192,
+          "forward": 24,
+          "backward": 7,
+          "vertical": 0,
+          "relaxed": 7,
+          "requested": 1,
+          "satisfied": 1,
+          "violated": 0,
+          "satisfaction_rate": 1.0,
+          "detected": 19,
+          "full": 13,
+          "partial": 0,
+          "unmet": 6,
+          "skipped": 6,
+          "compliance_rate": 0.6842105263157895
+        },
+        "geometry": true,
+        "selected": null
+      }
+    },
+    {
+      "model": "model44",
+      "cyclic": true,
+      "places": 10,
+      "transitions": 8,
+      "arcs": 20,
+      "instruction": "Umieść p2 nad p3.",
+      "baseline": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.05218316500031506,
+        "metrics": {
+          "crossing_pairs": 0,
+          "crossing_events": 0,
+          "length": 2180.8504802377674,
+          "node_bounds": [
+            -0.0001600000000010482,
+            -0.0001600000000010482,
+            1018.00016,
+            264.99984
+          ],
+          "node_area": 269770.0848,
+          "drawing_bounds": [
+            -0.0001600000000010482,
+            -0.0001600000000010482,
+            1018.00016,
+            295.0
+          ],
+          "drawing_area": 300310.25728005124,
+          "forward": 19,
+          "backward": 1,
+          "vertical": 0,
+          "relaxed": 0,
+          "requested": 0,
+          "satisfied": 0,
+          "violated": 0,
+          "satisfaction_rate": null,
+          "detected": 0,
+          "full": 0,
+          "partial": 0,
+          "unmet": 0,
+          "skipped": 0,
+          "compliance_rate": null
+        },
+        "geometry": true
+      },
+      "default": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.10313810699881287,
+        "metrics": {
+          "crossing_pairs": 0,
+          "crossing_events": 0,
+          "length": 2116.823894298619,
+          "node_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            1060.00016,
+            291.99984
+          ],
+          "node_area": 315360.09344,
+          "drawing_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            1060.00016,
+            291.99984
+          ],
+          "drawing_area": 315360.09344,
+          "forward": 18,
+          "backward": 2,
+          "vertical": 0,
+          "relaxed": 2,
+          "requested": 0,
+          "satisfied": 0,
+          "violated": 0,
+          "satisfaction_rate": null,
+          "detected": 9,
+          "full": 7,
+          "partial": 0,
+          "unmet": 2,
+          "skipped": 2,
+          "compliance_rate": 0.7777777777777778
+        },
+        "geometry": true,
+        "selected": null
+      },
+      "instructed": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.10517167799844174,
+        "metrics": {
+          "crossing_pairs": 0,
+          "crossing_events": 0,
+          "length": 2116.823894298619,
+          "node_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            1060.00016,
+            291.99984
+          ],
+          "node_area": 315360.09344,
+          "drawing_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            1060.00016,
+            291.99984
+          ],
+          "drawing_area": 315360.09344,
+          "forward": 18,
+          "backward": 2,
+          "vertical": 0,
+          "relaxed": 2,
+          "requested": 1,
+          "satisfied": 1,
+          "violated": 0,
+          "satisfaction_rate": 1.0,
+          "detected": 9,
+          "full": 7,
+          "partial": 0,
+          "unmet": 2,
+          "skipped": 2,
+          "compliance_rate": 0.7777777777777778
+        },
+        "geometry": true,
+        "selected": null
+      }
+    },
+    {
+      "model": "model45",
+      "cyclic": false,
+      "places": 15,
+      "transitions": 12,
+      "arcs": 29,
+      "instruction": "Umieść p5 nad p4.",
+      "baseline": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.0555523919974803,
+        "metrics": {
+          "crossing_pairs": 0,
+          "crossing_events": 0,
+          "length": 2080.982598348235,
+          "node_bounds": [
+            -0.0001600000000010482,
+            -0.0001600000000010482,
+            1600.00016,
+            216.00016
+          ],
+          "node_area": 345600.5811201024,
+          "drawing_bounds": [
+            -0.0001600000000010482,
+            -0.0001600000000010482,
+            1600.00016,
+            216.00016
+          ],
+          "drawing_area": 345600.5811201024,
+          "forward": 29,
+          "backward": 0,
+          "vertical": 0,
+          "relaxed": 0,
+          "requested": 0,
+          "satisfied": 0,
+          "violated": 0,
+          "satisfaction_rate": null,
+          "detected": 0,
+          "full": 0,
+          "partial": 0,
+          "unmet": 0,
+          "skipped": 0,
+          "compliance_rate": null
+        },
+        "geometry": true
+      },
+      "default": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.1414076319997548,
+        "metrics": {
+          "crossing_pairs": 0,
+          "crossing_events": 0,
+          "length": 2280.472564940189,
+          "node_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            1684.00016,
+            216.00016
+          ],
+          "node_area": 368064.6144001024,
+          "drawing_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            1684.00016,
+            216.00016
+          ],
+          "drawing_area": 368064.6144001024,
+          "forward": 29,
+          "backward": 0,
+          "vertical": 0,
+          "relaxed": 0,
+          "requested": 0,
+          "satisfied": 0,
+          "violated": 0,
+          "satisfaction_rate": null,
+          "detected": 11,
+          "full": 10,
+          "partial": 0,
+          "unmet": 1,
+          "skipped": 1,
+          "compliance_rate": 0.9090909090909091
+        },
+        "geometry": true,
+        "selected": null
+      },
+      "instructed": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.14060893599889823,
+        "metrics": {
+          "crossing_pairs": 0,
+          "crossing_events": 0,
+          "length": 2280.472564940189,
+          "node_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            1684.00016,
+            216.00016
+          ],
+          "node_area": 368064.6144001024,
+          "drawing_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            1684.00016,
+            216.00016
+          ],
+          "drawing_area": 368064.6144001024,
+          "forward": 29,
+          "backward": 0,
+          "vertical": 0,
+          "relaxed": 0,
+          "requested": 1,
+          "satisfied": 1,
+          "violated": 0,
+          "satisfaction_rate": 1.0,
+          "detected": 11,
+          "full": 10,
+          "partial": 0,
+          "unmet": 1,
+          "skipped": 1,
+          "compliance_rate": 0.9090909090909091
+        },
+        "geometry": true,
+        "selected": null
+      }
+    },
+    {
+      "model": "model46",
+      "cyclic": true,
+      "places": 13,
+      "transitions": 11,
+      "arcs": 26,
+      "instruction": "Umieść t4 nad t3.",
+      "baseline": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.05290682899794774,
+        "metrics": {
+          "crossing_pairs": 0,
+          "crossing_events": 0,
+          "length": 2417.974255149813,
+          "node_bounds": [
+            -0.0001600000000010482,
+            -0.0001600000000010482,
+            1204.00016,
+            389.99984
+          ],
+          "node_area": 469560.12480000005,
+          "drawing_bounds": [
+            -0.0001600000000010482,
+            -0.0001600000000010482,
+            1204.00016,
+            389.99984
+          ],
+          "drawing_area": 469560.12480000005,
+          "forward": 25,
+          "backward": 1,
+          "vertical": 0,
+          "relaxed": 0,
+          "requested": 0,
+          "satisfied": 0,
+          "violated": 0,
+          "satisfaction_rate": null,
+          "detected": 0,
+          "full": 0,
+          "partial": 0,
+          "unmet": 0,
+          "skipped": 0,
+          "compliance_rate": null
+        },
+        "geometry": true
+      },
+      "default": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.13009880999743473,
+        "metrics": {
+          "crossing_pairs": 1,
+          "crossing_events": 1,
+          "length": 3076.1735540873315,
+          "node_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            1268.00016,
+            389.99984
+          ],
+          "node_area": 502320.12480000005,
+          "drawing_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            1268.00016,
+            389.99984
+          ],
+          "drawing_area": 502320.12480000005,
+          "forward": 25,
+          "backward": 1,
+          "vertical": 0,
+          "relaxed": 1,
+          "requested": 0,
+          "satisfied": 0,
+          "violated": 0,
+          "satisfaction_rate": null,
+          "detected": 12,
+          "full": 10,
+          "partial": 0,
+          "unmet": 2,
+          "skipped": 2,
+          "compliance_rate": 0.8333333333333334
+        },
+        "geometry": true,
+        "selected": null
+      },
+      "instructed": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.13497356600055355,
+        "metrics": {
+          "crossing_pairs": 1,
+          "crossing_events": 1,
+          "length": 3076.1735540873315,
+          "node_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            1268.00016,
+            389.99984
+          ],
+          "node_area": 502320.12480000005,
+          "drawing_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            1268.00016,
+            389.99984
+          ],
+          "drawing_area": 502320.12480000005,
+          "forward": 25,
+          "backward": 1,
+          "vertical": 0,
+          "relaxed": 1,
+          "requested": 1,
+          "satisfied": 1,
+          "violated": 0,
+          "satisfaction_rate": 1.0,
+          "detected": 12,
+          "full": 10,
+          "partial": 0,
+          "unmet": 2,
+          "skipped": 2,
+          "compliance_rate": 0.8333333333333334
+        },
+        "geometry": true,
+        "selected": null
+      }
+    },
+    {
+      "model": "model47",
+      "cyclic": false,
+      "places": 18,
+      "transitions": 13,
+      "arcs": 39,
+      "instruction": "Umieść p16 nad p15.",
+      "baseline": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.055191958002978936,
+        "metrics": {
+          "crossing_pairs": 1,
+          "crossing_events": 1,
+          "length": 4588.7237442871665,
+          "node_bounds": [
+            -0.0001600000000010482,
+            -0.0001600000000010482,
+            1608.00016,
+            416.00016
+          ],
+          "node_area": 668928.6476801024,
+          "drawing_bounds": [
+            -0.0001600000000010482,
+            -0.0001600000000010482,
+            1608.00016,
+            416.05076904296874
+          ],
+          "drawing_area": 669010.0270373911,
+          "forward": 39,
+          "backward": 0,
+          "vertical": 0,
+          "relaxed": 0,
+          "requested": 0,
+          "satisfied": 0,
+          "violated": 0,
+          "satisfaction_rate": null,
+          "detected": 0,
+          "full": 0,
+          "partial": 0,
+          "unmet": 0,
+          "skipped": 0,
+          "compliance_rate": null
+        },
+        "geometry": true
+      },
+      "default": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.4951248549987213,
+        "metrics": {
+          "crossing_pairs": 5,
+          "crossing_events": 5,
+          "length": 5239.2100620496185,
+          "node_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            1684.00016,
+            460.00016
+          ],
+          "node_area": 783840.6924801024,
+          "drawing_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            1684.00016,
+            460.00016
+          ],
+          "drawing_area": 783840.6924801024,
+          "forward": 39,
+          "backward": 0,
+          "vertical": 0,
+          "relaxed": 0,
+          "requested": 0,
+          "satisfied": 0,
+          "violated": 0,
+          "satisfaction_rate": null,
+          "detected": 18,
+          "full": 14,
+          "partial": 0,
+          "unmet": 4,
+          "skipped": 4,
+          "compliance_rate": 0.7777777777777778
+        },
+        "geometry": true,
+        "selected": null
+      },
+      "instructed": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.4782818940002471,
+        "metrics": {
+          "crossing_pairs": 5,
+          "crossing_events": 5,
+          "length": 5239.2100620496185,
+          "node_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            1684.00016,
+            460.00016
+          ],
+          "node_area": 783840.6924801024,
+          "drawing_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            1684.00016,
+            460.00016
+          ],
+          "drawing_area": 783840.6924801024,
+          "forward": 39,
+          "backward": 0,
+          "vertical": 0,
+          "relaxed": 0,
+          "requested": 1,
+          "satisfied": 1,
+          "violated": 0,
+          "satisfaction_rate": 1.0,
+          "detected": 18,
+          "full": 14,
+          "partial": 0,
+          "unmet": 4,
+          "skipped": 4,
+          "compliance_rate": 0.7777777777777778
+        },
+        "geometry": true,
+        "selected": null
+      }
+    },
+    {
+      "model": "model48",
+      "cyclic": false,
+      "places": 16,
+      "transitions": 14,
+      "arcs": 34,
+      "instruction": "Umieść t7 nad t5.",
+      "baseline": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.062106557001243345,
+        "metrics": {
+          "crossing_pairs": 0,
+          "crossing_events": 0,
+          "length": 3586.20546885127,
+          "node_bounds": [
+            -0.0001600000000010482,
+            -0.0001600000000010482,
+            1406.00016,
+            387.00016
+          ],
+          "node_area": 544122.5737601024,
+          "drawing_bounds": [
+            -0.0001600000000010482,
+            -0.0001600000000010482,
+            1406.00016,
+            387.00016
+          ],
+          "drawing_area": 544122.5737601024,
+          "forward": 34,
+          "backward": 0,
+          "vertical": 0,
+          "relaxed": 0,
+          "requested": 0,
+          "satisfied": 0,
+          "violated": 0,
+          "satisfaction_rate": null,
+          "detected": 0,
+          "full": 0,
+          "partial": 0,
+          "unmet": 0,
+          "skipped": 0,
+          "compliance_rate": null
+        },
+        "geometry": true
+      },
+      "default": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.2041140590008581,
+        "metrics": {
+          "crossing_pairs": 0,
+          "crossing_events": 0,
+          "length": 3916.0523772018973,
+          "node_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            1476.00016,
+            383.00016
+          ],
+          "node_area": 572968.6012801024,
+          "drawing_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            1476.00016,
+            383.00016
+          ],
+          "drawing_area": 572968.6012801024,
+          "forward": 34,
+          "backward": 0,
+          "vertical": 0,
+          "relaxed": 0,
+          "requested": 0,
+          "satisfied": 0,
+          "violated": 0,
+          "satisfaction_rate": null,
+          "detected": 14,
+          "full": 14,
+          "partial": 0,
+          "unmet": 0,
+          "skipped": 0,
+          "compliance_rate": 1.0
+        },
+        "geometry": true,
+        "selected": null
+      },
+      "instructed": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.1894296359969303,
+        "metrics": {
+          "crossing_pairs": 4,
+          "crossing_events": 4,
+          "length": 4435.505799781626,
+          "node_bounds": [
+            -20.00016,
+            4.000159999999999,
+            1476.00016,
+            448.00016
+          ],
+          "node_area": 664224.14208,
+          "drawing_bounds": [
+            -20.00016,
+            4.000159999999999,
+            1476.00016,
+            448.00016
+          ],
+          "drawing_area": 664224.14208,
+          "forward": 34,
+          "backward": 0,
+          "vertical": 0,
+          "relaxed": 0,
+          "requested": 1,
+          "satisfied": 1,
+          "violated": 0,
+          "satisfaction_rate": 1.0,
+          "detected": 14,
+          "full": 14,
+          "partial": 0,
+          "unmet": 0,
+          "skipped": 0,
+          "compliance_rate": 1.0
+        },
+        "geometry": true,
+        "selected": null
+      }
+    },
+    {
+      "model": "model49",
+      "cyclic": true,
+      "places": 11,
+      "transitions": 11,
+      "arcs": 26,
+      "instruction": "Umieść t6 nad t5.",
+      "baseline": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.05385891699916101,
+        "metrics": {
+          "crossing_pairs": 0,
+          "crossing_events": 0,
+          "length": 2924.1558126652735,
+          "node_bounds": [
+            -0.0001600000000010482,
+            0.00015999999999927184,
+            1398.00016,
+            282.99984
+          ],
+          "node_area": 395633.64319989766,
+          "drawing_bounds": [
+            -0.0001600000000010482,
+            0.00015999999999927184,
+            1398.00016,
+            282.99984
+          ],
+          "drawing_area": 395633.64319989766,
+          "forward": 25,
+          "backward": 1,
+          "vertical": 0,
+          "relaxed": 0,
+          "requested": 0,
+          "satisfied": 0,
+          "violated": 0,
+          "satisfaction_rate": null,
+          "detected": 0,
+          "full": 0,
+          "partial": 0,
+          "unmet": 0,
+          "skipped": 0,
+          "compliance_rate": null
+        },
+        "geometry": true
+      },
+      "default": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.11560106199976872,
+        "metrics": {
+          "crossing_pairs": 0,
+          "crossing_events": 0,
+          "length": 3184.544112284342,
+          "node_bounds": [
+            -20.00016,
+            0.00015999999999927184,
+            1476.00016,
+            282.99984
+          ],
+          "node_area": 423367.61183989764,
+          "drawing_bounds": [
+            -20.00016,
+            0.00015999999999927184,
+            1476.00016,
+            282.99984
+          ],
+          "drawing_area": 423367.61183989764,
+          "forward": 25,
+          "backward": 1,
+          "vertical": 0,
+          "relaxed": 1,
+          "requested": 0,
+          "satisfied": 0,
+          "violated": 0,
+          "satisfaction_rate": null,
+          "detected": 13,
+          "full": 7,
+          "partial": 0,
+          "unmet": 6,
+          "skipped": 6,
+          "compliance_rate": 0.5384615384615384
+        },
+        "geometry": true,
+        "selected": null
+      },
+      "instructed": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.11630595899987384,
+        "metrics": {
+          "crossing_pairs": 1,
+          "crossing_events": 1,
+          "length": 3211.125799410972,
+          "node_bounds": [
+            -20.00016,
+            0.00015999999999927184,
+            1476.00016,
+            282.99984
+          ],
+          "node_area": 423367.61183989764,
+          "drawing_bounds": [
+            -20.00016,
+            0.00015999999999927184,
+            1476.00016,
+            282.99984
+          ],
+          "drawing_area": 423367.61183989764,
+          "forward": 25,
+          "backward": 1,
+          "vertical": 0,
+          "relaxed": 1,
+          "requested": 1,
+          "satisfied": 1,
+          "violated": 0,
+          "satisfaction_rate": 1.0,
+          "detected": 13,
+          "full": 7,
+          "partial": 0,
+          "unmet": 6,
+          "skipped": 6,
+          "compliance_rate": 0.5384615384615384
+        },
+        "geometry": true,
+        "selected": null
+      }
+    },
+    {
+      "model": "model50",
+      "cyclic": true,
+      "places": 25,
+      "transitions": 25,
+      "arcs": 58,
+      "instruction": "Umieść t13 nad t12.",
+      "baseline": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.06075352799962275,
+        "metrics": {
+          "crossing_pairs": 0,
+          "crossing_events": 0,
+          "length": 6582.923711245453,
+          "node_bounds": [
+            -0.0001600000000010482,
+            -0.0001600000000010482,
+            1592.00016,
+            667.00016
+          ],
+          "node_area": 1061864.7228801027,
+          "drawing_bounds": [
+            -0.0001600000000010482,
+            -0.0001600000000010482,
+            1592.00016,
+            744.0
+          ],
+          "drawing_area": 1184448.4928000513,
+          "forward": 56,
+          "backward": 2,
+          "vertical": 0,
+          "relaxed": 0,
+          "requested": 0,
+          "satisfied": 0,
+          "violated": 0,
+          "satisfaction_rate": null,
+          "detected": 0,
+          "full": 0,
+          "partial": 0,
+          "unmet": 0,
+          "skipped": 0,
+          "compliance_rate": null
+        },
+        "geometry": true
+      },
+      "default": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.4810875319999468,
+        "metrics": {
+          "crossing_pairs": 13,
+          "crossing_events": 13,
+          "length": 8884.248432967785,
+          "node_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            1268.00016,
+            740.99984
+          ],
+          "node_area": 954408.2371200001,
+          "drawing_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            1268.00016,
+            740.99984
+          ],
+          "drawing_area": 954408.2371200001,
+          "forward": 53,
+          "backward": 5,
+          "vertical": 0,
+          "relaxed": 5,
+          "requested": 0,
+          "satisfied": 0,
+          "violated": 0,
+          "satisfaction_rate": null,
+          "detected": 26,
+          "full": 23,
+          "partial": 0,
+          "unmet": 3,
+          "skipped": 3,
+          "compliance_rate": 0.8846153846153846
+        },
+        "geometry": true,
+        "selected": null
+      },
+      "instructed": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.4793655020002916,
+        "metrics": {
+          "crossing_pairs": 13,
+          "crossing_events": 13,
+          "length": 8884.248432967785,
+          "node_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            1268.00016,
+            740.99984
+          ],
+          "node_area": 954408.2371200001,
+          "drawing_bounds": [
+            -20.00016,
+            -0.0001600000000010482,
+            1268.00016,
+            740.99984
+          ],
+          "drawing_area": 954408.2371200001,
+          "forward": 53,
+          "backward": 5,
+          "vertical": 0,
+          "relaxed": 5,
+          "requested": 1,
+          "satisfied": 1,
+          "violated": 0,
+          "satisfaction_rate": 1.0,
+          "detected": 26,
+          "full": 23,
+          "partial": 0,
+          "unmet": 3,
+          "skipped": 3,
+          "compliance_rate": 0.8846153846153846
+        },
+        "geometry": true,
+        "selected": null
+      }
+    },
+    {
+      "model": "model51",
+      "cyclic": true,
+      "places": 7,
+      "transitions": 11,
+      "arcs": 22,
+      "instruction": "Umieść t9 nad t7.",
+      "baseline": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.05496903499806649,
+        "metrics": {
+          "crossing_pairs": 0,
+          "crossing_events": 0,
+          "length": 3839.8313426672466,
+          "node_bounds": [
+            -0.0001600000000010482,
+            0.00015999999999927184,
+            908.99984,
+            467.00016
+          ],
+          "node_area": 424503.0,
+          "drawing_bounds": [
+            -0.0001600000000010482,
+            0.00015999999999927184,
+            908.99984,
+            538.0
+          ],
+          "drawing_area": 489041.85455999995,
+          "forward": 19,
+          "backward": 3,
+          "vertical": 0,
+          "relaxed": 0,
+          "requested": 0,
+          "satisfied": 0,
+          "violated": 0,
+          "satisfaction_rate": null,
+          "detected": 0,
+          "full": 0,
+          "partial": 0,
+          "unmet": 0,
+          "skipped": 0,
+          "compliance_rate": null
+        },
+        "geometry": true
+      },
+      "default": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.10916287699728855,
+        "metrics": {
+          "crossing_pairs": 7,
+          "crossing_events": 7,
+          "length": 4210.585829541497,
+          "node_bounds": [
+            -20.00016,
+            0.00015999999999927184,
+            1159.99984,
+            467.00016
+          ],
+          "node_area": 551060.0,
+          "drawing_bounds": [
+            -20.00016,
+            0.00015999999999927184,
+            1159.99984,
+            467.00016
+          ],
+          "drawing_area": 551060.0,
+          "forward": 17,
+          "backward": 5,
+          "vertical": 0,
+          "relaxed": 5,
+          "requested": 0,
+          "satisfied": 0,
+          "violated": 0,
+          "satisfaction_rate": null,
+          "detected": 12,
+          "full": 5,
+          "partial": 0,
+          "unmet": 7,
+          "skipped": 7,
+          "compliance_rate": 0.4166666666666667
+        },
+        "geometry": true,
+        "selected": null
+      },
+      "instructed": {
+        "status": "ok",
+        "topology": true,
+        "seconds": 0.10727588400186505,
+        "metrics": {
+          "crossing_pairs": 9,
+          "crossing_events": 9,
+          "length": 4191.985430058671,
+          "node_bounds": [
+            -20.00016,
+            0.00015999999999927184,
+            1159.99984,
+            467.00016
+          ],
+          "node_area": 551060.0,
+          "drawing_bounds": [
+            -20.00016,
+            0.00015999999999927184,
+            1159.99984,
+            467.00016
+          ],
+          "drawing_area": 551060.0,
+          "forward": 17,
+          "backward": 5,
+          "vertical": 0,
+          "relaxed": 5,
+          "requested": 1,
+          "satisfied": 1,
+          "violated": 0,
+          "satisfaction_rate": 1.0,
+          "detected": 12,
+          "full": 5,
+          "partial": 0,
+          "unmet": 7,
+          "skipped": 7,
+          "compliance_rate": 0.4166666666666667
+        },
+        "geometry": true,
+        "selected": null
+      }
+    }
+  ]
+}

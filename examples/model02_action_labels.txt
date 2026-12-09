@@ -1,0 +1,1 @@
+Akcja "c" jest nad akcją "d".

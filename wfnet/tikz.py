@@ -75,7 +75,7 @@ def fragment(net: Network, source: str, layout: Layout) -> str:
             style = "trans"
             label = r"\bfseries " + node.label.translate(ESCAPES)
             inside = identifier(node.id)
-        side = "below" if node.id in below else "above"
+        side = layout.label_sides.get(node.id, "below" if node.id in below else "above")
         size = f"minimum width={box.width:.3f}bp,minimum height={box.height:.3f}bp"
         lines.append(f"% node {json.dumps(node.id)}")
         lines.append(

@@ -1,0 +1,61 @@
+% applied template 10 ['p1', 't1', 'p3', 't2']
+% skipped template 3 ['p3', 't2', 't4'] forward chain order conflicts at 'p3' -> 't2'
+% skipped template 4 ['p1', 't0', 't2'] forward chain order conflicts at 't0' -> 'p1'
+% applied template 5 ['t1', 'p2', 'p3']
+% applied template 6 ['t5', 'p4', 'p5']
+% applied template 1 ['p2', 't3', 'p4']
+% arc "p0" -> "t0"
+\draw[arc] (20.052bp,55.000bp) .. controls (39.767bp,55.000bp) and (69.484bp,55.000bp) .. (87.765bp,55.000bp);
+% arc "p1" -> "t1"
+\draw[arc] (228.050bp,101.000bp) .. controls (247.770bp,101.000bp) and (277.490bp,101.000bp) .. (295.770bp,101.000bp);
+% arc "p2" -> "t3"
+\draw[arc] (436.050bp,188.000bp) .. controls (455.770bp,188.000bp) and (485.490bp,188.000bp) .. (503.770bp,188.000bp);
+% arc "p3" -> "t2"
+\draw[arc] (400.210bp,88.090bp) .. controls (380.770bp,72.207bp) and (347.950bp,45.377bp) .. (328.290bp,29.312bp);
+% arc "p3" -> "t4"
+\draw[arc] (436.050bp,101.000bp) .. controls (455.770bp,101.000bp) and (485.490bp,101.000bp) .. (503.770bp,101.000bp);
+% arc "p4" -> "t5"
+\draw[arc] (642.600bp,180.130bp) .. controls (662.340bp,171.780bp) and (693.240bp,158.710bp) .. (711.960bp,150.790bp);
+% arc "p5" -> "t5"
+\draw[arc] (642.600bp,108.690bp) .. controls (662.340bp,116.850bp) and (693.240bp,129.630bp) .. (711.960bp,137.370bp);
+% arc "t0" -> "p1"
+\draw[arc] (120.250bp,62.188bp) .. controls (138.990bp,70.476bp) and (169.730bp,84.073bp) .. (189.410bp,92.776bp);
+% arc "t1" -> "p2"
+\draw[arc] (328.250bp,114.590bp) .. controls (348.020bp,131.130bp) and (381.140bp,158.840bp) .. (400.540bp,175.070bp);
+% arc "t1" -> "p3"
+\draw[arc] (328.250bp,101.000bp) .. controls (346.530bp,101.000bp) and (376.240bp,101.000bp) .. (395.950bp,101.000bp);
+% arc "t2" -> "p1"
+\draw[arc] (295.750bp,29.281bp) .. controls (276.100bp,45.343bp) and (243.240bp,72.197bp) .. (223.800bp,88.090bp);
+% arc "t3" -> "p4"
+\draw[arc] (536.250bp,188.000bp) .. controls (554.530bp,188.000bp) and (584.240bp,188.000bp) .. (603.950bp,188.000bp);
+% arc "t4" -> "p5"
+\draw[arc] (536.250bp,101.000bp) .. controls (554.530bp,101.000bp) and (584.240bp,101.000bp) .. (603.950bp,101.000bp);
+% arc "t5" -> "p6"
+\draw[arc] (744.250bp,144.000bp) .. controls (762.530bp,144.000bp) and (792.240bp,144.000bp) .. (811.950bp,144.000bp);
+% node "p0"
+\node[place,minimum width=40.000bp,minimum height=40.000bp,label={above:{$p_{0}$}}] (n0) at (0.000bp,55.000bp) {};
+\node[token] at (n0.center) {};
+% node "p1"
+\node[place,minimum width=40.000bp,minimum height=40.000bp,label={above:{$p_{1}$}}] (n1) at (208.000bp,101.000bp) {};
+% node "p2"
+\node[place,minimum width=40.000bp,minimum height=40.000bp,label={above:{$p_{2}$}}] (n2) at (416.000bp,188.000bp) {};
+% node "p3"
+\node[place,minimum width=40.000bp,minimum height=40.000bp,label={above:{$p_{3}$}}] (n3) at (416.000bp,101.000bp) {};
+% node "p4"
+\node[place,minimum width=40.000bp,minimum height=40.000bp,label={above:{$p_{4}$}}] (n4) at (624.000bp,188.000bp) {};
+% node "p5"
+\node[place,minimum width=40.000bp,minimum height=40.000bp,label={above:{$p_{5}$}}] (n5) at (624.000bp,101.000bp) {};
+% node "p6"
+\node[place,minimum width=40.000bp,minimum height=40.000bp,label={above:{$p_{6}$}}] (n6) at (832.000bp,144.000bp) {};
+% node "t0"
+\node[trans,minimum width=32.000bp,minimum height=32.000bp,label={above:{\bfseries a}}] (n7) at (104.000bp,55.000bp) {$t_{0}$};
+% node "t1"
+\node[trans,minimum width=32.000bp,minimum height=32.000bp,label={above:{\bfseries b}}] (n8) at (312.000bp,101.000bp) {$t_{1}$};
+% node "t2"
+\node[trans,minimum width=32.000bp,minimum height=32.000bp,label={above:{\bfseries c}}] (n9) at (312.000bp,16.000bp) {$t_{2}$};
+% node "t3"
+\node[trans,minimum width=32.000bp,minimum height=32.000bp,label={above:{\bfseries d}}] (n10) at (520.000bp,188.000bp) {$t_{3}$};
+% node "t4"
+\node[trans,minimum width=32.000bp,minimum height=32.000bp,label={above:{\bfseries e}}] (n11) at (520.000bp,101.000bp) {$t_{4}$};
+% node "t5"
+\node[trans,minimum width=32.000bp,minimum height=32.000bp,label={above:{\bfseries f}}] (n12) at (728.000bp,144.000bp) {$t_{5}$};

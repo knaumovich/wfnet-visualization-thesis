@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "mode": "constrained",
+  "source_model": "model02.dot",
+  "node_count": 11,
+  "arc_count": 12,
+  "constraints": [
+    {
+      "line": 1,
+      "text": "Umieść t3 nad t4.",
+      "relation": {
+        "type": "Above",
+        "nodes": [
+          "t3",
+          "t4"
+        ]
+      },
+      "satisfied": true
+    }
+  ],
+  "templates": [
+    {
+      "template": 3,
+      "members": [
+        "p0",
+        "t1",
+        "t2"
+      ],
+      "relations": [
+        {
+          "type": "SameColumn",
+          "nodes": [
+            "t1",
+            "t2"
+          ]
+        }
+      ],
+      "forward_chain": [],
+      "status": "applied",
+      "reason": null,
+      "priority": 0
+    },
+    {
+      "template": 3,
+      "members": [
+        "p1",
+        "t3",
+        "t4"
+      ],
+      "relations": [
+        {
+          "type": "SameColumn",
+          "nodes": [
+            "t3",
+            "t4"
+          ]
+        }
+      ],
+      "forward_chain": [],
+      "status": "applied",
+      "reason": null,
+      "priority": 1
+    },
+    {
+      "template": 4,
+      "members": [
+        "p3",
+        "t3",
+        "t4"
+      ],
+      "relations": [
+        {
+          "type": "SameColumn",
+          "nodes": [
+            "t3",
+            "t4"
+          ]
+        }
+      ],
+      "forward_chain": [],
+      "status": "applied",
+      "reason": null,
+      "priority": 2
+    },
+    {
+      "template": 4,
+      "members": [
+        "p4",
+        "t5",
+        "t6"
+      ],
+      "relations": [
+        {
+          "type": "SameColumn",
+          "nodes": [
+            "t5",
+            "t6"
+          ]
+        }
+      ],
+      "forward_chain": [],
+      "status": "applied",
+      "reason": null,
+      "priority": 3
+    },
+    {
+      "template": 2,
+      "members": [
+        "t2",
+        "p2",
+        "t5"
+      ],
+      "relations": [
+        {
+          "type": "SameRow",
+          "nodes": [
+            "t2",
+            "p2",
+            "t5"
+          ]
+        }
+      ],
+      "forward_chain": [
+        "t2",
+        "p2",
+        "t5"
+      ],
+      "status": "applied",
+      "reason": null,
+      "priority": 4
+    },
+    {
+      "template": 7,
+      "members": [
+        "p1",
+        "t3",
+        "t4",
+        "p3"
+      ],
+      "relations": [
+        {
+          "type": "SameColumn",
+          "nodes": [
+            "t3",
+            "t4"
+          ]
+        }
+      ],
+      "forward_chain": [],
+      "status": "applied",
+      "reason": null,
+      "priority": 5
+    }
+  ],
+  "relaxed_arcs": [],
+  "validation": {
+    "topology": true,
+    "geometry": true,
+    "sampled_clearance": true,
+    "mandatory_relations": true,
+    "applied_templates": true
+  },
+  "warnings": []
+}

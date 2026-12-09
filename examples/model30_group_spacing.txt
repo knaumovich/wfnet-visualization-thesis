@@ -1,0 +1,4 @@
+Rozmieść w równych odstępach od lewej do prawej: t0, p1, p5.
+Ułóż od góry do dołu: p4, p1, p2.
+Umieść powrót pętli loop/p1/t4/p4/t5 nad ścieżką.
+Umieść powrót pętli loop/p1/t1/p2/t2/p3/t3 pod ścieżką.

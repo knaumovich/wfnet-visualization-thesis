@@ -4,7 +4,7 @@ from dataclasses import dataclass
 from graphlib import CycleError, TopologicalSorter
 from typing import Optional
 
-from .constraints import Above, SameColumn, SameRow
+from .constraints import Above, EqualHorizontalSpacing, VerticalOrder, HorizontalOrder, LeftOf, LoopSide, SameColumn, SameRow, validate_relation
 from .templates import Match
 
 
@@ -19,6 +19,7 @@ class Placement:
     columns: list[tuple[str, ...]]
     rows: list[tuple[str, ...]]
     above: list[tuple[str, str]]
+    left_of: list[tuple[str, str]]
 
 
 class Contradiction(ValueError):
@@ -52,16 +53,26 @@ def check_order(arcs, group):
     order.prepare()
 
 
-def placement(net, relations):
+def placement(net, relations, *, strict_forward=True):
     names = [n.id for n in net.nodes]
+    for relation in relations:
+        validate_relation(relation, names)
     row_sets = [r.nodes for r in relations if isinstance(r, SameRow)]
     rows = membership(names, row_sets)
     cols = membership(names, [r.nodes for r in relations if isinstance(r, SameColumn)])
-    above = [r.nodes for r in relations if isinstance(r, Above)]
+    above = [pair for r in relations if isinstance(r, (Above, VerticalOrder))
+             for pair in zip(r.nodes, r.nodes[1:])]
     try:
         check_order(above, rows)
     except CycleError:
         raise Contradiction("strict vertical order forms a cycle") from None
+
+    left_of = [pair for r in relations if isinstance(r, (LeftOf, HorizontalOrder, EqualHorizontalSpacing))
+               for pair in zip(r.nodes, r.nodes[1:])]
+    try:
+        check_order(left_of, cols)
+    except CycleError:
+        raise Contradiction("strict horizontal order forms a cycle after column grouping") from None
 
     locations = {}
     for n in names:
@@ -70,13 +81,14 @@ def placement(net, relations):
             raise Contradiction(f"{locations[cell]!r} and {n!r} would occupy the same position")
         locations[cell] = n
     try:
-        check_order(net.arcs, cols)
+        if strict_forward:
+            check_order(net.arcs, cols)
     except CycleError:
         raise LayoutLimitation("merging these columns would prevent left-to-right arc order") from None
 
     # Preserve directed chain order for Stage C's median-Y tie breaker.
     row_order = [n for group in row_sets for n in group]
-    return Placement(groups_in_order(names, cols), groups_in_order(row_order, rows), above)
+    return Placement(groups_in_order(names, cols), groups_in_order(row_order, rows), above, left_of)
 
 
 def relevant_lines(net, instructions, preferences, failure):
@@ -97,6 +109,9 @@ def resolve(net, matches, instructions):
         check_order(net.arcs, {n.id: n.id for n in net.nodes})
     except CycleError:
         raise ValueError("rules mode requires an acyclic network; use --mode baseline for cycles") from None
+    for i in instructions:
+        if isinstance(i.relation, (LeftOf, HorizontalOrder, VerticalOrder, EqualHorizontalSpacing, LoopSide)):
+            raise ValueError(f"{i.describe()}: use --mode constrained for this instruction")
     mandatory = [i.relation for i in instructions]
     try:
         plan = placement(net, mandatory)

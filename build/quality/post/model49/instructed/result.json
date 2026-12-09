@@ -1,0 +1,585 @@
+{
+  "schema_version": 2,
+  "mode": "constrained",
+  "source_model": "model49.dot",
+  "node_count": 22,
+  "arc_count": 26,
+  "constraints": [
+    {
+      "line": 1,
+      "text": "Umieść t6 nad t5.",
+      "relation": {
+        "type": "Above",
+        "nodes": [
+          "t6",
+          "t5"
+        ]
+      },
+      "satisfied": true
+    }
+  ],
+  "templates": [
+    {
+      "template": 14,
+      "members": [
+        "p5",
+        "t7"
+      ],
+      "relations": [],
+      "forward_chain": [],
+      "proposed": false,
+      "accepted": false,
+      "status": "skipped",
+      "reason": "no isolated loop and distinct through path",
+      "compliance": "unmet",
+      "checks": {},
+      "priority": 0
+    },
+    {
+      "template": 3,
+      "members": [
+        "p3",
+        "t3",
+        "t4"
+      ],
+      "relations": [
+        {
+          "type": "SameColumn",
+          "nodes": [
+            "t3",
+            "t4"
+          ]
+        }
+      ],
+      "forward_chain": [],
+      "proposed": true,
+      "accepted": true,
+      "status": "applied",
+      "reason": null,
+      "compliance": "full",
+      "checks": {
+        "SameColumn ('t3', 't4')": true,
+        "left to right ('p3', 't3')": true,
+        "left to right ('p3', 't4')": true
+      },
+      "priority": 1
+    },
+    {
+      "template": 3,
+      "members": [
+        "p4",
+        "t5",
+        "t6"
+      ],
+      "relations": [
+        {
+          "type": "SameColumn",
+          "nodes": [
+            "t5",
+            "t6"
+          ]
+        }
+      ],
+      "forward_chain": [],
+      "proposed": true,
+      "accepted": true,
+      "status": "applied",
+      "reason": null,
+      "compliance": "full",
+      "checks": {
+        "SameColumn ('t5', 't6')": true,
+        "left to right ('p4', 't5')": true,
+        "left to right ('p4', 't6')": true
+      },
+      "priority": 2
+    },
+    {
+      "template": 3,
+      "members": [
+        "p5",
+        "t10",
+        "t7"
+      ],
+      "relations": [
+        {
+          "type": "SameColumn",
+          "nodes": [
+            "t10",
+            "t7"
+          ]
+        }
+      ],
+      "forward_chain": [],
+      "proposed": true,
+      "accepted": false,
+      "status": "skipped",
+      "reason": "would relax additional forward arc preferences; with line 1 Above(\"t6\", \"t5\") 'Umieść t6 nad t5.'",
+      "compliance": "partial",
+      "checks": {
+        "SameColumn ('t10', 't7')": false,
+        "left to right ('p5', 't10')": true,
+        "left to right ('p5', 't7')": false
+      },
+      "priority": 3
+    },
+    {
+      "template": 4,
+      "members": [
+        "p5",
+        "t3",
+        "t4",
+        "t7"
+      ],
+      "relations": [
+        {
+          "type": "SameColumn",
+          "nodes": [
+            "t3",
+            "t4",
+            "t7"
+          ]
+        }
+      ],
+      "forward_chain": [],
+      "proposed": true,
+      "accepted": true,
+      "status": "applied",
+      "reason": null,
+      "compliance": "full",
+      "checks": {
+        "SameColumn ('t3', 't4', 't7')": true,
+        "left to right ('t3', 'p5')": true,
+        "left to right ('t4', 'p5')": true,
+        "left to right ('t7', 'p5')": true
+      },
+      "priority": 4
+    },
+    {
+      "template": 4,
+      "members": [
+        "p9",
+        "t6",
+        "t9"
+      ],
+      "relations": [
+        {
+          "type": "SameColumn",
+          "nodes": [
+            "t6",
+            "t9"
+          ]
+        }
+      ],
+      "forward_chain": [],
+      "proposed": true,
+      "accepted": false,
+      "status": "skipped",
+      "reason": "would relax additional forward arc preferences; with line 1 Above(\"t6\", \"t5\") 'Umieść t6 nad t5.'",
+      "compliance": "partial",
+      "checks": {
+        "SameColumn ('t6', 't9')": false,
+        "left to right ('t6', 'p9')": true,
+        "left to right ('t9', 'p9')": true
+      },
+      "priority": 5
+    },
+    {
+      "template": 5,
+      "members": [
+        "t0",
+        "p1",
+        "p2"
+      ],
+      "relations": [
+        {
+          "type": "SameColumn",
+          "nodes": [
+            "p1",
+            "p2"
+          ]
+        }
+      ],
+      "forward_chain": [],
+      "proposed": true,
+      "accepted": true,
+      "status": "applied",
+      "reason": null,
+      "compliance": "full",
+      "checks": {
+        "SameColumn ('p1', 'p2')": true,
+        "left to right ('t0', 'p1')": true,
+        "left to right ('t0', 'p2')": true
+      },
+      "priority": 6
+    },
+    {
+      "template": 5,
+      "members": [
+        "t7",
+        "p5",
+        "p7"
+      ],
+      "relations": [
+        {
+          "type": "SameColumn",
+          "nodes": [
+            "p5",
+            "p7"
+          ]
+        }
+      ],
+      "forward_chain": [],
+      "proposed": true,
+      "accepted": true,
+      "status": "applied",
+      "reason": null,
+      "compliance": "full",
+      "checks": {
+        "SameColumn ('p5', 'p7')": true,
+        "left to right ('t7', 'p5')": true,
+        "left to right ('t7', 'p7')": true
+      },
+      "priority": 7
+    },
+    {
+      "template": 6,
+      "members": [
+        "t10",
+        "p5",
+        "p9"
+      ],
+      "relations": [
+        {
+          "type": "SameColumn",
+          "nodes": [
+            "p5",
+            "p9"
+          ]
+        }
+      ],
+      "forward_chain": [],
+      "proposed": true,
+      "accepted": false,
+      "status": "skipped",
+      "reason": "would relax additional forward arc preferences; with line 1 Above(\"t6\", \"t5\") 'Umieść t6 nad t5.'",
+      "compliance": "partial",
+      "checks": {
+        "SameColumn ('p5', 'p9')": false,
+        "left to right ('p5', 't10')": true,
+        "left to right ('p9', 't10')": true
+      },
+      "priority": 8
+    },
+    {
+      "template": 6,
+      "members": [
+        "t7",
+        "p5",
+        "p6"
+      ],
+      "relations": [
+        {
+          "type": "SameColumn",
+          "nodes": [
+            "p5",
+            "p6"
+          ]
+        }
+      ],
+      "forward_chain": [],
+      "proposed": true,
+      "accepted": false,
+      "status": "skipped",
+      "reason": "forward chain order conflicts at 'p5' -> 't7'; with line 1 Above(\"t6\", \"t5\") 'Umieść t6 nad t5.'",
+      "compliance": "partial",
+      "checks": {
+        "SameColumn ('p5', 'p6')": false,
+        "left to right ('p5', 't7')": false,
+        "left to right ('p6', 't7')": true
+      },
+      "priority": 9
+    },
+    {
+      "template": 1,
+      "members": [
+        "p1",
+        "t1",
+        "p3"
+      ],
+      "relations": [
+        {
+          "type": "SameRow",
+          "nodes": [
+            "p1",
+            "t1",
+            "p3"
+          ]
+        }
+      ],
+      "forward_chain": [
+        "p1",
+        "t1",
+        "p3"
+      ],
+      "proposed": true,
+      "accepted": true,
+      "status": "applied",
+      "reason": null,
+      "compliance": "full",
+      "checks": {
+        "SameRow ('p1', 't1', 'p3')": true,
+        "left to right ('p1', 't1', 'p3')": true
+      },
+      "priority": 10
+    },
+    {
+      "template": 1,
+      "members": [
+        "p2",
+        "t2",
+        "p4"
+      ],
+      "relations": [
+        {
+          "type": "SameRow",
+          "nodes": [
+            "p2",
+            "t2",
+            "p4"
+          ]
+        }
+      ],
+      "forward_chain": [
+        "p2",
+        "t2",
+        "p4"
+      ],
+      "proposed": true,
+      "accepted": true,
+      "status": "applied",
+      "reason": null,
+      "compliance": "full",
+      "checks": {
+        "SameRow ('p2', 't2', 'p4')": true,
+        "left to right ('p2', 't2', 'p4')": true
+      },
+      "priority": 11
+    },
+    {
+      "template": 1,
+      "members": [
+        "p7",
+        "t8",
+        "p8",
+        "t9"
+      ],
+      "relations": [
+        {
+          "type": "SameRow",
+          "nodes": [
+            "p7",
+            "t8",
+            "p8",
+            "t9"
+          ]
+        }
+      ],
+      "forward_chain": [
+        "p7",
+        "t8",
+        "p8",
+        "t9"
+      ],
+      "proposed": true,
+      "accepted": true,
+      "status": "applied",
+      "reason": null,
+      "compliance": "full",
+      "checks": {
+        "SameRow ('p7', 't8', 'p8', 't9')": true,
+        "left to right ('p7', 't8', 'p8', 't9')": true
+      },
+      "priority": 12
+    }
+  ],
+  "relaxed_arcs": [
+    {
+      "tail": "p5",
+      "head": "t7",
+      "reason": "column precedence cycle"
+    }
+  ],
+  "validation": {
+    "topology": true,
+    "geometry": true,
+    "sampled_clearance": true,
+    "mandatory_relations": true,
+    "applied_templates": true
+  },
+  "warnings": [],
+  "metrics": {
+    "crossing_pairs": 1,
+    "crossing_events": 1,
+    "length": 3407.0928538920894,
+    "node_bounds": [
+      -20.00016,
+      0.00015999999999927184,
+      1476.00016,
+      282.99984
+    ],
+    "node_area": 423367.61183989764,
+    "drawing_bounds": [
+      -20.00016,
+      0.00015999999999927184,
+      1476.00016,
+      282.99984
+    ],
+    "drawing_area": 423367.61183989764,
+    "forward": 25,
+    "backward": 1,
+    "vertical": 0,
+    "relaxed": 1,
+    "requested": 1,
+    "satisfied": 1,
+    "violated": 0,
+    "satisfaction_rate": 1.0,
+    "detected": 13,
+    "full": 8,
+    "partial": 4,
+    "unmet": 1,
+    "skipped": 5,
+    "compliance_rate": 0.6153846153846154
+  },
+  "selected": "original",
+  "alternatives": {
+    "original": {
+      "metrics": {
+        "crossing_pairs": 1,
+        "crossing_events": 1,
+        "length": 3407.0928538920894,
+        "node_bounds": [
+          -20.00016,
+          0.00015999999999927184,
+          1476.00016,
+          282.99984
+        ],
+        "node_area": 423367.61183989764,
+        "drawing_bounds": [
+          -20.00016,
+          0.00015999999999927184,
+          1476.00016,
+          282.99984
+        ],
+        "drawing_area": 423367.61183989764,
+        "forward": 25,
+        "backward": 1,
+        "vertical": 0,
+        "relaxed": 1,
+        "requested": 1,
+        "satisfied": 1,
+        "violated": 0,
+        "satisfaction_rate": 1.0,
+        "detected": 13,
+        "full": 8,
+        "partial": 4,
+        "unmet": 1,
+        "skipped": 5,
+        "compliance_rate": 0.6153846153846154
+      },
+      "score": [
+        0,
+        1,
+        -8,
+        1,
+        3407.0928538920894,
+        423367.61183989764
+      ]
+    },
+    "baseline_order": {
+      "metrics": {
+        "crossing_pairs": 1,
+        "crossing_events": 1,
+        "length": 3407.0928538920894,
+        "node_bounds": [
+          -20.00016,
+          0.00015999999999927184,
+          1476.00016,
+          282.99984
+        ],
+        "node_area": 423367.61183989764,
+        "drawing_bounds": [
+          -20.00016,
+          0.00015999999999927184,
+          1476.00016,
+          282.99984
+        ],
+        "drawing_area": 423367.61183989764,
+        "forward": 25,
+        "backward": 1,
+        "vertical": 0,
+        "relaxed": 1,
+        "requested": 1,
+        "satisfied": 1,
+        "violated": 0,
+        "satisfaction_rate": 1.0,
+        "detected": 13,
+        "full": 8,
+        "partial": 4,
+        "unmet": 1,
+        "skipped": 5,
+        "compliance_rate": 0.6153846153846154
+      },
+      "score": [
+        0,
+        1,
+        -8,
+        1,
+        3407.0928538920894,
+        423367.61183989764
+      ]
+    },
+    "baseline_columns": {
+      "metrics": {
+        "crossing_pairs": 1,
+        "crossing_events": 1,
+        "length": 2930.0099996951067,
+        "node_bounds": [
+          -0.0001600000000010482,
+          0.00015999999999927184,
+          1398.00016,
+          282.99984
+        ],
+        "node_area": 395633.64319989766,
+        "drawing_bounds": [
+          -0.0001600000000010482,
+          0.00015999999999927184,
+          1398.00016,
+          282.99984
+        ],
+        "drawing_area": 395633.64319989766,
+        "forward": 25,
+        "backward": 1,
+        "vertical": 0,
+        "relaxed": 1,
+        "requested": 1,
+        "satisfied": 1,
+        "violated": 0,
+        "satisfaction_rate": 1.0,
+        "detected": 13,
+        "full": 6,
+        "partial": 6,
+        "unmet": 1,
+        "skipped": 7,
+        "compliance_rate": 0.46153846153846156
+      },
+      "score": [
+        0,
+        1,
+        -6,
+        1,
+        2930.0099996951067,
+        395633.64319989766
+      ]
+    }
+  }
+}

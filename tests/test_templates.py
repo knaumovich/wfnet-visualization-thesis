@@ -1,7 +1,7 @@
 import pytest
 
 from wfnet.network import Network, Node
-from wfnet.templates import Diamond, Match, SameColumn, SameRow, detect_diamonds, detect_templates
+from wfnet.templates import Diamond, Match, SameColumn, SameRow, detect_diamonds, detect_short_cycles, detect_templates
 
 
 def test_place_with_two_incoming_transitions():
@@ -97,3 +97,32 @@ def test_inexact_diamonds_are_rejected(removed, added):
     nodes += [Node(n, "transition", n) for n in ("lower", "upper", "third")]
     arcs = [("fork", "upper"), ("fork", "lower"), ("upper", "merge"), ("lower", "merge")]
     assert detect_diamonds(Network(nodes, [arc for arc in arcs if arc not in removed] + added)) == []
+
+
+def test_short_cycle_keeps_directed_order_and_allows_external_arcs():
+    nodes = [Node(n, "place", n) for n in ("draft", "review", "archive")]
+    nodes += [Node(n, "transition", "action") for n in ("submit", "revise")]
+    arcs = [("draft", "submit"), ("submit", "review"), ("review", "revise"),
+            ("revise", "draft"), ("submit", "archive"), ("draft", "submit")]
+    expected = [("draft", "submit", "review", "revise")]
+    assert detect_short_cycles(Network(nodes, arcs)) == expected
+    assert detect_short_cycles(Network(nodes[::-1], arcs[::-1])) == expected
+
+
+@pytest.mark.parametrize("arcs", [
+    [("p", "a"), ("a", "p")],
+    [("p", "a"), ("a", "q"), ("p", "b"), ("b", "q")],
+    [("p", "a"), ("a", "q"), ("q", "b"), ("b", "p"), ("p", "b")],
+    [("p", "a"), ("a", "q"), ("q", "b"), ("b", "r"), ("r", "c"), ("c", "p")],
+], ids=["two-node-loop", "forward-diamond", "extra-reverse-arc", "six-node-loop"])
+def test_short_cycle_excludes_other_motifs(arcs):
+    nodes = [Node(n, "place", n) for n in ("p", "q", "r")]
+    nodes += [Node(n, "transition", n) for n in ("a", "b", "c")]
+    assert detect_short_cycles(Network(nodes, arcs)) == []
+
+
+def test_overlapping_cycles_keep_each_distinct_path():
+    nodes = [Node(n, "place", n) for n in ("p", "q")]
+    nodes += [Node(n, "transition", n) for n in ("a", "b", "c")]
+    arcs = [("p", "b"), ("b", "q"), ("p", "a"), ("a", "q"), ("q", "c"), ("c", "p")]
+    assert detect_short_cycles(Network(nodes, arcs)) == [("p", "a", "q", "c"), ("p", "b", "q", "c")]

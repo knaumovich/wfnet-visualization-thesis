@@ -1,0 +1,15 @@
+\documentclass[border=4pt]{standalone}
+\usepackage[utf8]{inputenc}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\tikzset{
+  place/.style={circle,draw,fill=white,line width=1.75pt,inner sep=0pt,minimum size=40pt},
+  trans/.style={rectangle,draw,fill=white,line width=1.75pt,inner sep=0pt,minimum size=32pt},
+  arc/.style={line width=1.75pt,-{Latex[round,length=7pt,width=5.5pt]}},
+  token/.style={circle,fill=black,inner sep=0pt,minimum size=5pt}
+}
+\begin{document}
+\begin{tikzpicture}[font=\large,label distance=1pt]
+\input{figure.tikz}
+\end{tikzpicture}
+\end{document}

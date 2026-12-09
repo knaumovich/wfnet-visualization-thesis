@@ -1,0 +1,37 @@
+% applied template 15 ['admit', 'ready', 'leave', 'reopen', 'review', 'return']
+% applied template 3 ['ready', 'leave', 'reopen']
+% applied template 4 ['ready', 'admit', 'return']
+% skipped template 2 ['reopen', 'review', 'return'] forward chain order conflicts at 'reopen' -> 'review'
+% arc "source" -> "admit"
+\draw[arc] (20.031bp,62.000bp) .. controls (40.495bp,62.000bp) and (72.174bp,62.000bp) .. (93.242bp,62.000bp);
+% arc "ready" -> "leave"
+\draw[arc] (250.030bp,62.000bp) .. controls (271.010bp,62.000bp) and (303.770bp,62.000bp) .. (324.810bp,62.000bp);
+% arc "ready" -> "reopen"
+\draw[arc] (246.970bp,73.214bp) .. controls (266.460bp,86.097bp) and (298.600bp,107.340bp) .. (320.730bp,121.960bp);
+% arc "review" -> "return"
+\draw[arc] (209.970bp,138.000bp) .. controls (190.150bp,138.000bp) and (159.810bp,138.000bp) .. (138.780bp,138.000bp);
+% arc "admit" -> "ready"
+\draw[arc] (136.630bp,62.000bp) .. controls (157.580bp,62.000bp) and (189.110bp,62.000bp) .. (209.620bp,62.000bp);
+% arc "leave" -> "done"
+\draw[arc] (365.030bp,77.154bp) .. controls (387.430bp,94.096bp) and (423.250bp,121.200bp) .. (443.900bp,136.820bp);
+% arc "reopen" -> "review"
+\draw[arc] (319.480bp,138.000bp) .. controls (298.570bp,138.000bp) and (269.380bp,138.000bp) .. (250.100bp,138.000bp);
+% arc "return" -> "ready"
+\draw[arc] (138.550bp,122.440bp) .. controls (160.760bp,107.760bp) and (193.500bp,86.121bp) .. (213.190bp,73.110bp);
+% node "source"
+\node[place,minimum width=40.000bp,minimum height=40.000bp,label={above:{source}}] (n0) at (0.000bp,62.000bp) {};
+\node[token] at (n0.center) {};
+% node "ready"
+\node[place,minimum width=40.000bp,minimum height=40.000bp,label={above:{ready}}] (n1) at (230.000bp,62.000bp) {};
+% node "review"
+\node[place,minimum width=40.000bp,minimum height=40.000bp,label={above:{review}}] (n2) at (230.000bp,138.000bp) {};
+% node "done"
+\node[place,minimum width=40.000bp,minimum height=40.000bp,label={above:{done}}] (n3) at (460.000bp,149.000bp) {};
+% node "admit"
+\node[trans,minimum width=43.000bp,minimum height=32.000bp,label={above:{\bfseries admit}}] (n4) at (115.000bp,62.000bp) {admit};
+% node "leave"
+\node[trans,minimum width=40.000bp,minimum height=32.000bp,label={above:{\bfseries leave}}] (n5) at (345.000bp,62.000bp) {leave};
+% node "reopen"
+\node[trans,minimum width=51.000bp,minimum height=32.000bp,label={above:{\bfseries reopen}}] (n6) at (345.000bp,138.000bp) {reopen};
+% node "return"
+\node[trans,minimum width=47.000bp,minimum height=32.000bp,label={above:{\bfseries return}}] (n7) at (115.000bp,138.000bp) {return};

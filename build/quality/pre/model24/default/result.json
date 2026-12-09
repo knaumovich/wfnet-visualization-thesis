@@ -1,0 +1,148 @@
+{
+  "schema_version": 2,
+  "mode": "constrained",
+  "source_model": "model24.dot",
+  "node_count": 10,
+  "arc_count": 10,
+  "constraints": [],
+  "templates": [
+    {
+      "template": 11,
+      "members": [
+        "p1",
+        "t1",
+        "p2",
+        "t2",
+        "p3",
+        "t3"
+      ],
+      "relations": [],
+      "forward_chain": [],
+      "status": "skipped",
+      "reason": "0 viable return orientations",
+      "priority": 0
+    },
+    {
+      "template": 3,
+      "members": [
+        "p1",
+        "t1",
+        "t4"
+      ],
+      "relations": [
+        {
+          "type": "SameColumn",
+          "nodes": [
+            "t1",
+            "t4"
+          ]
+        }
+      ],
+      "forward_chain": [],
+      "status": "applied",
+      "reason": null,
+      "priority": 1
+    },
+    {
+      "template": 4,
+      "members": [
+        "p1",
+        "t0",
+        "t3"
+      ],
+      "relations": [
+        {
+          "type": "SameColumn",
+          "nodes": [
+            "t0",
+            "t3"
+          ]
+        }
+      ],
+      "forward_chain": [],
+      "status": "applied",
+      "reason": null,
+      "priority": 2
+    },
+    {
+      "template": 2,
+      "members": [
+        "t1",
+        "p2",
+        "t2",
+        "p3",
+        "t3"
+      ],
+      "relations": [
+        {
+          "type": "SameRow",
+          "nodes": [
+            "t1",
+            "p2",
+            "t2",
+            "p3",
+            "t3"
+          ]
+        }
+      ],
+      "forward_chain": [
+        "t1",
+        "p2",
+        "t2",
+        "p3",
+        "t3"
+      ],
+      "status": "skipped",
+      "reason": "would relax additional forward arc preferences",
+      "priority": 3
+    }
+  ],
+  "relaxed_arcs": [
+    {
+      "tail": "t2",
+      "head": "p3",
+      "reason": "column precedence cycle"
+    }
+  ],
+  "validation": {
+    "topology": true,
+    "geometry": true,
+    "sampled_clearance": true,
+    "mandatory_relations": true,
+    "applied_templates": true
+  },
+  "warnings": [],
+  "metrics": {
+    "crossing_pairs": 2,
+    "crossing_events": 2,
+    "length": 1181.5129132778352,
+    "node_bounds": [
+      -20.00016,
+      29.00016,
+      535.99984,
+      198.00016
+    ],
+    "node_area": 93964.0,
+    "drawing_bounds": [
+      -20.00016,
+      29.00016,
+      535.99984,
+      198.00016
+    ],
+    "drawing_area": 93964.0,
+    "forward": 9,
+    "backward": 1,
+    "vertical": 0,
+    "relaxed": 1,
+    "requested": 0,
+    "satisfied": 0,
+    "violated": 0,
+    "satisfaction_rate": null,
+    "detected": 4,
+    "full": 2,
+    "partial": 0,
+    "unmet": 2,
+    "skipped": 2,
+    "compliance_rate": 0.5
+  }
+}
